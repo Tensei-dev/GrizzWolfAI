@@ -7,8 +7,8 @@ secao: "acontece"
 tags: ["facom","acontece"]
 source: "https://facom.ufu.br/acontece/2026/11/especializacao-em-ciencia-de-dados-aplicada-turma-ii"
 publicado: "2026-11-13"
-atualizado: "2026-11-25"
-hash: "f9fed159e5498d7d"
+atualizado: "2026-11-27"
+hash: "11fdbe625de0e82b"
 ---
 
 # Especialização em Ciência de Dados Aplicada – Turma II
@@ -29,7 +29,11 @@ Com carga horária de 360 horas e duração de 18 meses, o curso tem como objeti
 
 -   **Taxa de inscrição:** R$ 100,00;
 
+-   **Mensalidade:** 18x R$599;
+
 -   **Link para o edital:** [Edital nº 9/2026](https://facom.ufu.br/node/3743);
+
+-   **Retificação do edital:** [https://sei.ufu.br/sei/publicacoes/controlador\_publicacoes.php?acao=publicacao\_visualizar&id\_documento=8822764&id\_orgao\_publicacao=0](https://sei.ufu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=8822764&id_orgao_publicacao=0)
 
 -   **Link para inscrição:** [https://sistemas.fau.org.br/participante/index.xhtml?idevento=1154](https://sistemas.fau.org.br/participante/index.xhtml?idevento=1154)
 
