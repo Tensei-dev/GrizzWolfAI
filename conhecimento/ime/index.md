@@ -15,8 +15,8 @@ source: "https://ime.ufu.br"
 
 - [Concurso Público de provas e títulos para preenchimento de vaga(s) de Professor(a) do Magistério Superior na área de Matemática Aplicada.](editais/2026-10-concurso-publico-de-provas-e-titulos-para-preenchimento-de-vagas-de-professora-do.md) — Concurso Docente EDITAL PROGEP Nº 156/2026 Público-alvo: Professor Data de publicação: 08/10/2026 As inscrições devem ser realizadas, exclusivamente, pelo endereço eletrônico iniciando-se às 15 horas…
 - [EDITAL DE SELEÇÃO DE ESTUDANTES PARA INGRESSO NO PET ESTATÍSTICA](editais/2026-10-edital-de-selecao-de-estudantes-para-ingresso-no-pet-estatistica.md) — PET EDITAL IME Nº 2/2026 Público-alvo: Estudante Data de publicação: 02/10/2026 O PET Estatística da UFU está com inscrições abertas para novos integrantes.
-- [EDITAL DIRIME Nº 14/2026](editais/2026-11-edital-dirime-no-142026.md) — Outros EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Público-alvo: Professor Data de publicação: 18/11/2026 Arquivos: Edital — EDITAL DIRIME Nº 14/2026
-- [EDITAL DIRIME Nº 15/2026](editais/2026-11-edital-dirime-no-152026.md) — Outros EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Público-alvo: Professor Data de publicação: 18/11/2026 Arquivos: Edital — EDITAL DIRIME Nº 15/2026
+- [EDITAL DIRIME Nº 14/2026](editais/2026-11-edital-dirime-no-142026.md) — Outros EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Público-alvo: Professor Data de publicação: 18/11/2026 Arquivos: Edital — EDITAL DIRIME Nº 14/2026 Resultado Final — HOMOLOGAÇÃO - DIRIME Nº 14/2026
+- [EDITAL DIRIME Nº 15/2026](editais/2026-11-edital-dirime-no-152026.md) — Outros EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Público-alvo: Professor Data de publicação: 18/11/2026 Arquivos: Edital — EDITAL DIRIME Nº 15/2026 Resultado Final — HOMOLOGAÇÃO - DIRIME Nº 15/2026.
 
 ## egressos (1)
 
