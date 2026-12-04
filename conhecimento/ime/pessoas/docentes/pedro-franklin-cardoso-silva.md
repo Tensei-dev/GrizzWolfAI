@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Pedro Franklin Cardoso Silva"
-description: "Professor Adjunto - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 27/02/2018 (8 anos, 8 meses, 23 dias) Regime de…"
+description: "Professor Adjunto - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 27/02/2018 (8 anos, 9 meses, 7 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/pedro-franklin-cardoso-silva"
 publicado: "2019-11-11"
 atualizado: "2026-07-27"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto - Doutorado - Dedicação Exclusiva","cargo":"Professor Adjunto","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"pedrofranklin@ufu.br"}
-hash: "e77e3ac1d2b2c529"
+hash: "2692e4af28a62736"
 ---
 
 # Pedro Franklin Cardoso Silva
@@ -22,7 +22,7 @@ Professor Adjunto - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 27/02/2018 (8 anos, 8 meses, 23 dias)
+**Data de ingresso:** 27/02/2018 (8 anos, 9 meses, 7 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

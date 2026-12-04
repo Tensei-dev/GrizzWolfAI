@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Cecília Carolina Simeão de Freitas"
-description: "Situação Funcional: Ex-técnico Data de ingresso: 01/11/2022 (4 anos, 18 dias)"
+description: "Situação Funcional: Ex-técnico Data de ingresso: 01/11/2022 (4 anos, 1 mês, 3 dias)"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,11 +9,11 @@ source: "https://ime.ufu.br/pessoas/tecnico-administrativos/cecilia-carolina-sim
 publicado: "2022-11-01"
 atualizado: "2025-05-13"
 pessoa: {"categoria":"Técnico-Administrativo","situacao":"Ex-técnico"}
-hash: "8f0be55116f0249d"
+hash: "7a8cd8251bda0929"
 ---
 
 # Cecília Carolina Simeão de Freitas
 
 **Situação Funcional:** Ex-técnico
 
-**Data de ingresso:** 01/11/2022 (4 anos, 18 dias)
+**Data de ingresso:** 01/11/2022 (4 anos, 1 mês, 3 dias)
