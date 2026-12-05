@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Geraldo Marcio De Azevedo Botelho"
-description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 01/02/1989 (37 anos, 10 meses, 3 dias) Regime de…"
+description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 01/02/1989 (37 anos, 10 meses, 4 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/geraldo-marcio-de-azevedo-botelho"
 publicado: "2019-11-11"
 atualizado: "2026-07-27"
 pessoa: {"categoria":"Docente","funcao":"Professor Titular - Doutorado - Dedicação Exclusiva","cargo":"Professor Titular","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"botelho@ufu.br","areas":"Matemática (ênfase em Análise Funcional, atuando principalmente nos seguintes temas: aplicações multilineares e polinômios homogêneos entre espaços de Banach, holomorfia em dimensão infinita, geometria dos espaços de Banach); aplicações multilineares e polinômios homogêneos entre espaços de Banach, holomorfia em dimensão infinita, geometria dos espaços de Banach"}
-hash: "1e71a95054ae477d"
+hash: "84c4a02e58beabce"
 ---
 
 # Geraldo Marcio De Azevedo Botelho
@@ -22,7 +22,7 @@ Professor Titular - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 01/02/1989 (37 anos, 10 meses, 3 dias)
+**Data de ingresso:** 01/02/1989 (37 anos, 10 meses, 4 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

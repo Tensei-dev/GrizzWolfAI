@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Patrícia Ferreira Paranaíba"
-description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 12/11/2013 (13 anos, 22 dias) Regime de…"
+description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 12/11/2013 (13 anos, 23 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/patricia-ferreira-paranaiba"
 publicado: "2020-01-21"
 atualizado: "2026-10-23"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"patriciaparanaiba@ufu.br"}
-hash: "d41736e7c3f76e17"
+hash: "52fb77ad08327a64"
 ---
 
 # Patrícia Ferreira Paranaíba
@@ -22,7 +22,7 @@ Professor Associado - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 12/11/2013 (13 anos, 22 dias)
+**Data de ingresso:** 12/11/2013 (13 anos, 23 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

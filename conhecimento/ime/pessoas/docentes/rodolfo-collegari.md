@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Rodolfo Collegari"
-description: "Professor Adjunto - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 14/03/2017 (9 anos, 8 meses, 20 dias) Regime de…"
+description: "Professor Adjunto - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 14/03/2017 (9 anos, 8 meses, 21 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/rodolfo-collegari"
 publicado: "2019-11-11"
 atualizado: "2026-07-14"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto - Doutorado - Dedicação Exclusiva","cargo":"Professor Adjunto","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"collegari@ufu.br","areas":"Matemática (ênfase em Equações Diferenciais Ordinárias Generalizadas e Sistemas Dinâmicos com Impulso)"}
-hash: "c103fd76396fa6c9"
+hash: "496108d58db4c914"
 ---
 
 # Rodolfo Collegari
@@ -22,7 +22,7 @@ Professor Adjunto - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 14/03/2017 (9 anos, 8 meses, 20 dias)
+**Data de ingresso:** 14/03/2017 (9 anos, 8 meses, 21 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

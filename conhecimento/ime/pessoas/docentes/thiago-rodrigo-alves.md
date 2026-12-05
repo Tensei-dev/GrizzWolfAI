@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Thiago Rodrigo Alves"
-description: "Dedicação Exclusiva Situação Funcional: Em exercício Data de ingresso: 09/03/2026 (8 meses, 25 dias) Regime de Trabalho: Dedicação Exclusiva Currículo Lattes alves.thiago@ufu.br +55 34 3230-9459…"
+description: "Dedicação Exclusiva Situação Funcional: Em exercício Data de ingresso: 09/03/2026 (8 meses, 26 dias) Regime de Trabalho: Dedicação Exclusiva Currículo Lattes alves.thiago@ufu.br +55 34 3230-9459…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/thiago-rodrigo-alves"
 publicado: "2026-04-13"
 atualizado: "2026-11-25"
 pessoa: {"categoria":"Docente","funcao":"Dedicação Exclusiva","situacao":"Em exercício","regime":"Dedicação Exclusiva","email":"alves.thiago@ufu.br"}
-hash: "e17efc853a939cfd"
+hash: "04336f27881af69e"
 ---
 
 # Thiago Rodrigo Alves
@@ -18,7 +18,7 @@ Dedicação Exclusiva
 
 **Situação Funcional:** Em exercício
 
-**Data de ingresso:** 09/03/2026 (8 meses, 25 dias)
+**Data de ingresso:** 09/03/2026 (8 meses, 26 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

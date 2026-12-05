@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Ana Paula Tremura Galves"
-description: "Professor Associado II - Doutorado - Dedicação Exclusiva Cargo: Professor Associado II Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 15/07/2013 (13 anos, 4 meses, 19 dias)…"
+description: "Professor Associado II - Doutorado - Dedicação Exclusiva Cargo: Professor Associado II Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 15/07/2013 (13 anos, 4 meses, 20 dias)…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/ana-paula-tremura-galves"
 publicado: "2019-11-11"
 atualizado: "2026-10-15"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado II - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado II","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"ana.galves@ufu.br","areas":"Matemática (ênfase em Matemática Pura, atuando principalmente nos seguintes temas: spherical space forms, binary tetrahedral group, fundamental domain, contracting homotopy e reidemeister torsion); spherical space forms, binary tetrahedral group, fundamental domain, contracting homotopy e reidemeister torsion"}
-hash: "854584d9763922e2"
+hash: "4222ed9ca6de4f38"
 ---
 
 # Ana Paula Tremura Galves
@@ -22,7 +22,7 @@ Professor Associado II - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 15/07/2013 (13 anos, 4 meses, 19 dias)
+**Data de ingresso:** 15/07/2013 (13 anos, 4 meses, 20 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

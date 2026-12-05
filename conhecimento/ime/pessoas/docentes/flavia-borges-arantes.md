@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Flávia Borges Arantes"
-description: "Situação Funcional: Aposentado Data de ingresso: 01/03/1983 (43 anos, 9 meses, 3 dias) Data da Saida: 01/06/2011"
+description: "Situação Funcional: Aposentado Data de ingresso: 01/03/1983 (43 anos, 9 meses, 4 dias) Data da Saida: 01/06/2011"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/flavia-borges-arantes"
 publicado: "2025-02-04"
 atualizado: "2025-02-04"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "36ac518da87c9846"
+hash: "cd9f7529a839240a"
 ---
 
 # Flávia Borges Arantes
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 01/03/1983 (43 anos, 9 meses, 3 dias)
+**Data de ingresso:** 01/03/1983 (43 anos, 9 meses, 4 dias)
 
 **Data da Saida:** 01/06/2011

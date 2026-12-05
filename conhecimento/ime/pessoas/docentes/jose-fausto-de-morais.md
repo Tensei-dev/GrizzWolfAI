@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "José Fausto de Morais"
-description: "Professor Associado IV - Doutorado - Dedicação Exclusiva Cargo: Professor Associado IV Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 04/03/2009 (17 anos, 9 meses) Regime de…"
+description: "Professor Associado IV - Doutorado - Dedicação Exclusiva Cargo: Professor Associado IV Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 04/03/2009 (17 anos, 9 meses, 1 dia)…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/jose-fausto-de-morais"
 publicado: "2019-11-11"
 atualizado: "2026-10-21"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado IV - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado IV","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"jfmorais@ufu.br","areas":"Matemática Superior, Pesquisa Operacional, Metodologia Científica, Probabilidade, Estatística, Bioestatística, Psicometria e Educação Matemática/Estatística"}
-hash: "24ed0bfb45b78f25"
+hash: "0b18c180db723569"
 ---
 
 # José Fausto de Morais
@@ -22,7 +22,7 @@ Professor Associado IV - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 04/03/2009 (17 anos, 9 meses)
+**Data de ingresso:** 04/03/2009 (17 anos, 9 meses, 1 dia)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

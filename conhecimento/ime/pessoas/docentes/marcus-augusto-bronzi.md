@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Marcus Augusto Bronzi"
-description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 29/08/2013 (13 anos, 3 meses, 5 dias) Regime…"
+description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 29/08/2013 (13 anos, 3 meses, 6 dias) Regime…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/marcus-augusto-bronzi"
 publicado: "2019-11-11"
 atualizado: "2026-10-21"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"mbronzi@ufu.br","areas":"Matemática (ênfase em Sistemas Dinâmicos, atuando principalmente nos seguintes temas: Sistemas Dinâmicos Hiperbólicos, Medidas de SRB e Bifurcações Homoclínicas); Sistemas Dinâmicos Hiperbólicos, Medidas de SRB e Bifurcações Homoclínicas"}
-hash: "284c44fd7f2ceac6"
+hash: "28d4125c26f20694"
 ---
 
 # Marcus Augusto Bronzi
@@ -22,7 +22,7 @@ Professor Associado - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 29/08/2013 (13 anos, 3 meses, 5 dias)
+**Data de ingresso:** 29/08/2013 (13 anos, 3 meses, 6 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

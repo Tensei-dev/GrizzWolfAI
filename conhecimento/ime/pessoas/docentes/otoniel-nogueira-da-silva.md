@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Otoniel Nogueira da Silva"
-description: "Professor Adjunto - Pós-doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Pós-doutorado Data de ingresso: 04/12/2025 (1 ano) Regime de Trabalho:…"
+description: "Professor Adjunto - Pós-doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Pós-doutorado Data de ingresso: 04/12/2025 (1 ano, 1 dia) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/otoniel-nogueira-da-silva"
 publicado: "2025-02-19"
 atualizado: "2026-07-27"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto - Pós-doutorado - Dedicação Exclusiva","cargo":"Professor Adjunto","situacao":"Em exercício","titulacao":"Pós-doutorado","regime":"Dedicação Exclusiva","email":"otoniel@ufu.br"}
-hash: "a2888b10817c84e0"
+hash: "100e415af2e8380b"
 ---
 
 # Otoniel Nogueira da Silva
@@ -22,7 +22,7 @@ Professor Adjunto - Pós-doutorado - Dedicação Exclusiva
 
 **Titulação:** Pós-doutorado
 
-**Data de ingresso:** 04/12/2025 (1 ano)
+**Data de ingresso:** 04/12/2025 (1 ano, 1 dia)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 
