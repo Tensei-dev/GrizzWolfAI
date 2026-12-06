@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Rodrigo Lambert"
-description: "Situação Funcional: Ex-docente Data de ingresso: 05/06/2013 (13 anos, 6 meses) Data da Saida: 24/04/2024"
+description: "Situação Funcional: Ex-docente Data de ingresso: 05/06/2013 (13 anos, 6 meses, 1 dia) Data da Saida: 24/04/2024"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/rodrigo-lambert-0"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"Ex-docente"}
-hash: "d624b1c9e17eef09"
+hash: "22c2a66875d00722"
 ---
 
 # Rodrigo Lambert
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 05/06/2013 (13 anos, 6 meses)
+**Data de ingresso:** 05/06/2013 (13 anos, 6 meses, 1 dia)
 
 **Data da Saida:** 24/04/2024

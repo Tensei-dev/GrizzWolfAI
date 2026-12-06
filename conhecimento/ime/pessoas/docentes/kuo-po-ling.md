@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Kuo Po Ling"
-description: "Professor Associado I - Doutorado - Dedicação Exclusiva Cargo: Professor Associado I Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 23/03/2010 (16 anos, 8 meses, 12 dias)…"
+description: "Professor Associado I - Doutorado - Dedicação Exclusiva Cargo: Professor Associado I Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 23/03/2010 (16 anos, 8 meses, 13 dias)…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/kuo-po-ling"
 publicado: "2019-11-11"
 atualizado: "2026-10-21"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado I - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado I","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"kuo@ufu.br","areas":"Matemática (ênfase em Análise)"}
-hash: "70800341717e5064"
+hash: "c7083476c34903e6"
 ---
 
 # Kuo Po Ling
@@ -22,7 +22,7 @@ Professor Associado I - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 23/03/2010 (16 anos, 8 meses, 12 dias)
+**Data de ingresso:** 23/03/2010 (16 anos, 8 meses, 13 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Denis Fernandes da Silva"
-description: "Professor Assistente I Cargo: Professor Assistente I Situação Funcional: Em exercício Data de ingresso: 26/02/2026 (9 meses, 9 dias) Currículo Lattes denisfer@ufu.br 2026 - 1 2025 - 2 Endereço:…"
+description: "Professor Assistente I Cargo: Professor Assistente I Situação Funcional: Em exercício Data de ingresso: 26/02/2026 (9 meses, 10 dias) Currículo Lattes denisfer@ufu.br 2026 - 1 2025 - 2 Endereço:…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/denis-fernandes-da-silva"
 publicado: "2026-03-23"
 atualizado: "2026-10-15"
 pessoa: {"categoria":"Docente","funcao":"Professor Assistente I","cargo":"Professor Assistente I","situacao":"Em exercício","endereco":"Campus Monte Carmelo","email":"denisfer@ufu.br"}
-hash: "748af0e05d1ef79e"
+hash: "a4ad88867f5480f1"
 ---
 
 # Denis Fernandes da Silva
@@ -20,7 +20,7 @@ Professor Assistente I
 
 **Situação Funcional:** Em exercício
 
-**Data de ingresso:** 26/02/2026 (9 meses, 9 dias)
+**Data de ingresso:** 26/02/2026 (9 meses, 10 dias)
 
 [Currículo Lattes](https://lattes.cnpq.br/1199759269041384 "Currículo Lattes de Denis Fernandes da Silva")
 

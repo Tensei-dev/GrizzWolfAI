@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Sarah Faria Monteiro Mazzini Costa"
-description: "Professor Adjunto - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 31/05/2022 (4 anos, 6 meses, 4 dias) Regime de…"
+description: "Professor Adjunto - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 31/05/2022 (4 anos, 6 meses, 5 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/sarah-faria-monteiro-mazzini-costa"
 publicado: "2022-06-10"
 atualizado: "2026-07-27"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto - Doutorado - Dedicação Exclusiva","cargo":"Professor Adjunto","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"sarahmazzini@ufu.br"}
-hash: "2ce29138c4189b5d"
+hash: "8a5394e492cc5962"
 ---
 
 # Sarah Faria Monteiro Mazzini Costa
@@ -22,7 +22,7 @@ Professor Adjunto - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 31/05/2022 (4 anos, 6 meses, 4 dias)
+**Data de ingresso:** 31/05/2022 (4 anos, 6 meses, 5 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

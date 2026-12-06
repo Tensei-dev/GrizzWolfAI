@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Túlio Vales Deslandes Ferreira"
-description: "Situação Funcional: Ex-docente Data de ingresso: 08/06/2022 (4 anos, 5 meses, 27 dias) Data da Saida: 16/12/2024"
+description: "Situação Funcional: Ex-docente Data de ingresso: 08/06/2022 (4 anos, 5 meses, 28 dias) Data da Saida: 16/12/2024"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/tulio-vales-deslandes-ferreira-0"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"Ex-docente"}
-hash: "bcc1503c7a93999a"
+hash: "d06e635298398a0f"
 ---
 
 # Túlio Vales Deslandes Ferreira
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 08/06/2022 (4 anos, 5 meses, 27 dias)
+**Data de ingresso:** 08/06/2022 (4 anos, 5 meses, 28 dias)
 
 **Data da Saida:** 16/12/2024

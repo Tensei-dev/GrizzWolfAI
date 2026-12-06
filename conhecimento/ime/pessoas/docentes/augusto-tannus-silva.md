@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Augusto Tannús Silva"
-description: "Professor Substituto Cargo: Professor Substituto Situação Funcional: Em exercício Data de ingresso: 05/12/2024 (2 anos) ime@ufu.br 2025 - 2"
+description: "Professor Substituto Cargo: Professor Substituto Situação Funcional: Em exercício Data de ingresso: 05/12/2024 (2 anos, 1 dia) ime@ufu.br 2025 - 2"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/augusto-tannus-silva"
 publicado: "2025-02-19"
 atualizado: "2026-04-15"
 pessoa: {"categoria":"Docente","funcao":"Professor Substituto","cargo":"Professor Substituto","situacao":"Em exercício","email":"ime@ufu.br"}
-hash: "7a6d574c08f02b59"
+hash: "d9a4bd3371ddd55f"
 ---
 
 # Augusto Tannús Silva
@@ -20,7 +20,7 @@ Professor Substituto
 
 **Situação Funcional:** Em exercício
 
-**Data de ingresso:** 05/12/2024 (2 anos)
+**Data de ingresso:** 05/12/2024 (2 anos, 1 dia)
 
 [ime@ufu.br](mailto:ime@ufu.br)
 

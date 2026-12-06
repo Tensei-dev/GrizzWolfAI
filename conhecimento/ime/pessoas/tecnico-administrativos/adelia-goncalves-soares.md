@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Adélia Gonçalves Soares"
-description: "Secretário(a) - Doutorado Cargo: Secretário(a) Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 05/10/2004 (22 anos, 2 meses) Formação: Possui graduação em Letras: Licenciatura…"
+description: "Secretário(a) - Doutorado Cargo: Secretário(a) Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 05/10/2004 (22 anos, 2 meses, 1 dia) Formação: Possui graduação em Letras:…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/tecnico-administrativos/adelia-goncalves-soa
 publicado: "2020-03-30"
 atualizado: "2025-03-18"
 pessoa: {"categoria":"Técnico-Administrativo","funcao":"Secretário(a) - Doutorado","cargo":"Secretário(a)","situacao":"Em exercício","titulacao":"Doutorado","unidade_organizacional":"Instituto de Matemática e Estatística","email":"adelia@ufu.br"}
-hash: "041d52ee52afe003"
+hash: "1155cea3097dae45"
 ---
 
 # Adélia Gonçalves Soares
@@ -22,7 +22,7 @@ Secretário(a) - Doutorado
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 05/10/2004 (22 anos, 2 meses)
+**Data de ingresso:** 05/10/2004 (22 anos, 2 meses, 1 dia)
 
 **Formação:**
 

@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Teresa Cleidecer Dias"
-description: "Situação Funcional: Aposentado Data de ingresso: 01/06/1980 (46 anos, 6 meses, 4 dias) Data da Saida: 03/04/1991"
+description: "Situação Funcional: Aposentado Data de ingresso: 01/06/1980 (46 anos, 6 meses, 5 dias) Data da Saida: 03/04/1991"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/teresa-cleidecer-dias"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "b14643e32865cc1e"
+hash: "b7c9b8153fe81a2c"
 ---
 
 # Teresa Cleidecer Dias
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 01/06/1980 (46 anos, 6 meses, 4 dias)
+**Data de ingresso:** 01/06/1980 (46 anos, 6 meses, 5 dias)
 
 **Data da Saida:** 03/04/1991
