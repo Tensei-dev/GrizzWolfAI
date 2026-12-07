@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Márcia Augusta Crosara"
-description: "Situação Funcional: In memoriam Data de ingresso: 01/04/1977 (49 anos, 8 meses, 5 dias) Data da Saida: 03/08/2005"
+description: "Situação Funcional: In memoriam Data de ingresso: 01/04/1977 (49 anos, 8 meses, 6 dias) Data da Saida: 03/08/2005"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/marcia-augusta-crosara"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"In memoriam"}
-hash: "cd3147b21269e130"
+hash: "0c2631fd0ba34b48"
 ---
 
 # Márcia Augusta Crosara
 
 **Situação Funcional:** In memoriam
 
-**Data de ingresso:** 01/04/1977 (49 anos, 8 meses, 5 dias)
+**Data de ingresso:** 01/04/1977 (49 anos, 8 meses, 6 dias)
 
 **Data da Saida:** 03/08/2005

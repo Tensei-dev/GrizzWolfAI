@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Jean Venato Santos"
-description: "Professor Associado IV - Doutorado - Dedicação Exclusiva Cargo: Professor Associado IV Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 01/02/2011 (15 anos, 10 meses, 5 dias)…"
+description: "Professor Associado IV - Doutorado - Dedicação Exclusiva Cargo: Professor Associado IV Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 01/02/2011 (15 anos, 10 meses, 6 dias)…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/jean-venato-santos"
 publicado: "2019-11-11"
 atualizado: "2026-10-21"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado IV - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado IV","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"jvenatos@ufu.br"}
-hash: "2c6eaecea77a287c"
+hash: "c94eb47a1e50c9d2"
 ---
 
 # Jean Venato Santos
@@ -22,7 +22,7 @@ Professor Associado IV - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 01/02/2011 (15 anos, 10 meses, 5 dias)
+**Data de ingresso:** 01/02/2011 (15 anos, 10 meses, 6 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

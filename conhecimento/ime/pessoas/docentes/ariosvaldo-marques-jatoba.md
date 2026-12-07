@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Ariosvaldo Marques Jatobá"
-description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 04/03/2009 (17 anos, 9 meses, 2 dias) Regime de…"
+description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 04/03/2009 (17 anos, 9 meses, 3 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/ariosvaldo-marques-jatoba"
 publicado: "2019-11-11"
 atualizado: "2026-10-15"
 pessoa: {"categoria":"Docente","funcao":"Professor Titular - Doutorado - Dedicação Exclusiva","cargo":"Professor Titular","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"marquesjatoba@ufu.br","areas":"Matemática (ênfase em Análise Funcional, atuando principalmente nos seguintes temas: polinômios homogêneos entre espaços de Banach, holomorfia, funções inteiras nucleares e integrais de tipo limitado); polinômios homogêneos entre espaços de Banach, holomorfia, funções inteiras nucleares e integrais de tipo limitado"}
-hash: "4154201a79809a67"
+hash: "f1849bdafa14267d"
 ---
 
 # Ariosvaldo Marques Jatobá
@@ -22,7 +22,7 @@ Professor Titular - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 04/03/2009 (17 anos, 9 meses, 2 dias)
+**Data de ingresso:** 04/03/2009 (17 anos, 9 meses, 3 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

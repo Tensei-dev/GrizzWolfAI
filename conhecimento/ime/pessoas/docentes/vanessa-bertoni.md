@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Vanessa Bertoni"
-description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 30/07/2009 (17 anos, 4 meses, 6 dias) Regime…"
+description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 30/07/2009 (17 anos, 4 meses, 7 dias) Regime…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/vanessa-bertoni"
 publicado: "2019-11-11"
 atualizado: "2026-07-27"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"bertoni@ufu.br","areas":"funções univalentes e polinômios ortogonais"}
-hash: "385cb406f72c0ca9"
+hash: "9c648375f54f0c6c"
 ---
 
 # Vanessa Bertoni
@@ -22,7 +22,7 @@ Professor Associado - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 30/07/2009 (17 anos, 4 meses, 6 dias)
+**Data de ingresso:** 30/07/2009 (17 anos, 4 meses, 7 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Luís Antônio Benedetti"
-description: "Situação Funcional: Aposentado Data de ingresso: 01/01/1982 (44 anos, 11 meses, 5 dias) Data da Saida: 01/02/2017"
+description: "Situação Funcional: Aposentado Data de ingresso: 01/01/1982 (44 anos, 11 meses, 6 dias) Data da Saida: 01/02/2017"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/luis-antonio-benedetti"
 publicado: "2025-02-04"
 atualizado: "2025-02-04"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "575c7d0f69147dd1"
+hash: "57a37e3b9f9ffaad"
 ---
 
 # Luís Antônio Benedetti
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 01/01/1982 (44 anos, 11 meses, 5 dias)
+**Data de ingresso:** 01/01/1982 (44 anos, 11 meses, 6 dias)
 
 **Data da Saida:** 01/02/2017

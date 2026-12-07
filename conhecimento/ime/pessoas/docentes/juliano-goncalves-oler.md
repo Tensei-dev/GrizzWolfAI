@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Juliano Gonçalves Oler"
-description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 05/03/2010 (16 anos, 9 meses, 1 dia) Regime de…"
+description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 05/03/2010 (16 anos, 9 meses, 2 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/juliano-goncalves-oler"
 publicado: "2019-11-11"
 atualizado: "2026-10-21"
 pessoa: {"categoria":"Docente","funcao":"Professor Titular - Doutorado - Dedicação Exclusiva","cargo":"Professor Titular","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"jgoler@ufu.br"}
-hash: "7ce7fa8f8fba027b"
+hash: "f23cb5a8c120ab23"
 ---
 
 # Juliano Gonçalves Oler
@@ -22,7 +22,7 @@ Professor Titular - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 05/03/2010 (16 anos, 9 meses, 1 dia)
+**Data de ingresso:** 05/03/2010 (16 anos, 9 meses, 2 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

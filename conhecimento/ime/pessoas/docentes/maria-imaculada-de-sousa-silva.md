@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Maria Imaculada de Sousa Silva"
-description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 05/11/2009 (17 anos, 1 mês, 1 dia) Regime de…"
+description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 05/11/2009 (17 anos, 1 mês, 2 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/maria-imaculada-de-sousa-silva"
 publicado: "2019-11-11"
 atualizado: "2026-07-27"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"maria@ufu.br","areas":"Probabilidade e Estatística (ênfase em Probabilidade e Estatística Aplicadas, atuando principalmente nos seguintes temas: estatística genética, mapeamento de QTL, inferência bayesiana, séries temporais); estatística genética, mapeamento de QTL, inferência bayesiana, séries temporais"}
-hash: "880a84392b95b202"
+hash: "6f9faf8bc29be1ee"
 ---
 
 # Maria Imaculada de Sousa Silva
@@ -22,7 +22,7 @@ Professor Associado - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 05/11/2009 (17 anos, 1 mês, 1 dia)
+**Data de ingresso:** 05/11/2009 (17 anos, 1 mês, 2 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

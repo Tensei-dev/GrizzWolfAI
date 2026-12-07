@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Margareth Assis Pinto Oliveira"
-description: "Situação Funcional: Aposentado Data de ingresso: 01/08/1978 (48 anos, 4 meses, 5 dias) Data da Saida: 25/11/1997"
+description: "Situação Funcional: Aposentado Data de ingresso: 01/08/1978 (48 anos, 4 meses, 6 dias) Data da Saida: 25/11/1997"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/margareth-assis-pinto-oliveira"
 publicado: "2025-02-04"
 atualizado: "2025-02-04"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "a4a69a705ecb4019"
+hash: "66979d897905173d"
 ---
 
 # Margareth Assis Pinto Oliveira
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 01/08/1978 (48 anos, 4 meses, 5 dias)
+**Data de ingresso:** 01/08/1978 (48 anos, 4 meses, 6 dias)
 
 **Data da Saida:** 25/11/1997

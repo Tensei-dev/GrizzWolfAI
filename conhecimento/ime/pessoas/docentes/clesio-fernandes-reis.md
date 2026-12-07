@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Clésio Fernandes Reis"
-description: "Situação Funcional: Aposentado Data de ingresso: 01/09/1975 (51 anos, 3 meses, 5 dias) Data da Saida: 04/09/1998"
+description: "Situação Funcional: Aposentado Data de ingresso: 01/09/1975 (51 anos, 3 meses, 6 dias) Data da Saida: 04/09/1998"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/clesio-fernandes-reis"
 publicado: "2025-02-04"
 atualizado: "2025-02-04"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "13c4a75b01d0f711"
+hash: "093e89b08087ca35"
 ---
 
 # Clésio Fernandes Reis
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 01/09/1975 (51 anos, 3 meses, 5 dias)
+**Data de ingresso:** 01/09/1975 (51 anos, 3 meses, 6 dias)
 
 **Data da Saida:** 04/09/1998

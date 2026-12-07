@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Maurício Romero Sicre"
-description: "Situação Funcional: Ex-docente Data de ingresso: 23/08/2004 (22 anos, 3 meses, 13 dias) Data da Saida: 12/01/2006"
+description: "Situação Funcional: Ex-docente Data de ingresso: 23/08/2004 (22 anos, 3 meses, 14 dias) Data da Saida: 12/01/2006"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/mauricio-romero-sicre"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"Ex-docente"}
-hash: "25aeeb2f08bf8a18"
+hash: "c89b938a48e8e466"
 ---
 
 # Maurício Romero Sicre
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 23/08/2004 (22 anos, 3 meses, 13 dias)
+**Data de ingresso:** 23/08/2004 (22 anos, 3 meses, 14 dias)
 
 **Data da Saida:** 12/01/2006

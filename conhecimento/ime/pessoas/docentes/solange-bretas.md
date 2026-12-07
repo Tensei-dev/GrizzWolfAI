@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Solange Bretas"
-description: "Situação Funcional: Aposentado Data de ingresso: 01/04/1978 (48 anos, 8 meses, 5 dias) Data da Saida: 23/07/1996"
+description: "Situação Funcional: Aposentado Data de ingresso: 01/04/1978 (48 anos, 8 meses, 6 dias) Data da Saida: 23/07/1996"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/solange-bretas"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "fbd69d3b4d35dcd4"
+hash: "c377e61bbd9b4cb6"
 ---
 
 # Solange Bretas
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 01/04/1978 (48 anos, 8 meses, 5 dias)
+**Data de ingresso:** 01/04/1978 (48 anos, 8 meses, 6 dias)
 
 **Data da Saida:** 23/07/1996

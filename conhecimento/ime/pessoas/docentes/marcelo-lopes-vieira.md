@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Marcelo Lopes Vieira"
-description: "Professor Adjunto - Mestrado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Mestrado Data de ingresso: 06/02/2012 (14 anos, 10 meses) Regime de Trabalho:…"
+description: "Professor Adjunto - Mestrado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Em exercício Titulação: Mestrado Data de ingresso: 06/02/2012 (14 anos, 10 meses, 1 dia) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/marcelo-lopes-vieira"
 publicado: "2019-11-11"
 atualizado: "2026-10-21"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto - Mestrado - Dedicação Exclusiva","cargo":"Professor Adjunto","situacao":"Em exercício","titulacao":"Mestrado","regime":"Dedicação Exclusiva","email":"marcelolv@ufu.br"}
-hash: "e7960198c94f1a4f"
+hash: "33052d05f2a57c4d"
 ---
 
 # Marcelo Lopes Vieira
@@ -22,7 +22,7 @@ Professor Adjunto - Mestrado - Dedicação Exclusiva
 
 **Titulação:** Mestrado
 
-**Data de ingresso:** 06/02/2012 (14 anos, 10 meses)
+**Data de ingresso:** 06/02/2012 (14 anos, 10 meses, 1 dia)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 
