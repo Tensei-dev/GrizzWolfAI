@@ -8,7 +8,7 @@ tags: ["facom","servicos"]
 source: "https://facom.ufu.br/servicos/dispensas-equivalencias-ciencia-da-computacao"
 publicado: "2018-05-14"
 atualizado: "2026-07-17"
-hash: "ab80d800e317b557"
+hash: "9e067af448e29253"
 ---
 
 # Dispensas / Equivalências - Ciência da Computação
@@ -41,7 +41,7 @@ Para eventuais dúvidas e esclarecimentos, permanecemos à disposição através
 
 **Setor responsável:**
 
-[Curso de Bacharelado em Ciência da Computação](../graduacao/ciencia-da-computacao/conheca.md)
+[Curso de Bacharelado em Ciência da Computação](https://facom.ufu.br/graduacao/ciencia-da-computacao/conheca)
 
 cocom@ufu.br +55 34 3239-4218 **Ramal:** 4218
 

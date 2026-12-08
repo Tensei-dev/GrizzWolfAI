@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/vinicius-soares-ol
 publicado: "2018-09-05"
 atualizado: "2019-03-29"
 pessoa: {"categoria":"Técnico-Administrativo","funcao":"Assistente em Administração","cargo":"Assistente em Administração","unidade_organizacional":"Faculdade de Computação"}
-hash: "3a23e9d99dceae6c"
+hash: "7c0cd5cfda6b8527"
 ---
 
 # Vinícius Soares Oliveira de Sousa Gervásio
@@ -18,6 +18,6 @@ Assistente em Administração
 
 **Cargo:** Assistente em Administração
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)
 
 [Currículo Lattes](http://lattes.cnpq.br/4832311436510414 "Currículo Lattes de Vinícius Soares Oliveira de Sousa Gervásio")

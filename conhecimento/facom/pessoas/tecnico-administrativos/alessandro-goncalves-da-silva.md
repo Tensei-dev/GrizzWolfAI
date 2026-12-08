@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/alessandro-goncalv
 publicado: "2018-10-11"
 atualizado: "2022-11-11"
 pessoa: {"categoria":"Técnico-Administrativo","funcao":"Analista de Tecnologia da Informação","cargo":"Analista de Tecnologia da Informação","situacao":"Em exercício","unidade_organizacional":"Faculdade de Computação","email":"alessandro@ufu.br"}
-hash: "d07d7f71486b2c1f"
+hash: "793bd9be49c93e59"
 ---
 
 # Alessandro Gonçalves da Silva
@@ -20,7 +20,7 @@ Analista de Tecnologia da Informação
 
 **Situação Funcional:** Em exercício
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)
 
 [alessandro@ufu.br](mailto:alessandro@ufu.br)
 

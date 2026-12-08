@@ -9,12 +9,12 @@ tags: ["facom","graduacao","bsi-mc"]
 source: "https://facom.ufu.br/graduacao/bsi-montecarmelo/docentes"
 publicado: "2018-05-04"
 atualizado: "2019-05-31"
-hash: "5f08ca1649285e4e"
+hash: "47472628cdc6cb41"
 ---
 
 # Corpo Docente
 
-### [Adriano Mendonça Rocha](../../pessoas/docentes/adriano-mendonca-rocha.md)
+### [Adriano Mendonça Rocha](https://facom.ufu.br/pessoas/docentes/adriano-mendonca-rocha)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -26,7 +26,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1053 **R:**1053
 
-### [Caio Augusto Rodrigues dos Santos](../../pessoas/docentes/caio-augusto-rodrigues-dos-santos.md)
+### [Caio Augusto Rodrigues dos Santos](https://facom.ufu.br/pessoas/docentes/caio-augusto-rodrigues-dos-santos)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -38,7 +38,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1044
 
-### [Carlos Cesar Mansur Tuma](../../pessoas/docentes/carlos-cesar-mansur-tuma.md)
+### [Carlos Cesar Mansur Tuma](https://facom.ufu.br/pessoas/docentes/carlos-cesar-mansur-tuma)
 
 Professor Adjunto - Nível III - Doutorado - Dedicação Exclusiva
 
@@ -50,7 +50,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1081 **R:**1081
 
-### [Claudiney Ramos Tinoco](../../pessoas/docentes/claudiney-ramos-tinoco.md)
+### [Claudiney Ramos Tinoco](https://facom.ufu.br/pessoas/docentes/claudiney-ramos-tinoco)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -62,7 +62,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1044
 
-### [Daniel Stefany Duarte Caetano](../../pessoas/docentes/daniel-stefany-duarte-caetano.md)
+### [Daniel Stefany Duarte Caetano](https://facom.ufu.br/pessoas/docentes/daniel-stefany-duarte-caetano)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -86,7 +86,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1044 **R:**1044
 
-### [Diego Nunes Molinos](../../pessoas/docentes/diego-nunes-molinos.md)
+### [Diego Nunes Molinos](https://facom.ufu.br/pessoas/docentes/diego-nunes-molinos)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -96,7 +96,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 [diego.molinos@ufu.br](mailto:diego.molinos@ufu.br)
 
-### [Igor da Penha Natal](../../pessoas/docentes/igor-da-penha-natal.md)
+### [Igor da Penha Natal](https://facom.ufu.br/pessoas/docentes/igor-da-penha-natal)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -108,7 +108,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1044 **R:**1044
 
-### [João Batista Simão](../../pessoas/docentes/joao-batista-simao.md)
+### [João Batista Simão](https://facom.ufu.br/pessoas/docentes/joao-batista-simao)
 
 Professor Adjunto - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -120,7 +120,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1049
 
-### [Leonardo Muttoni](../../pessoas/docentes/leonardo-muttoni.md)
+### [Leonardo Muttoni](https://facom.ufu.br/pessoas/docentes/leonardo-muttoni)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -156,7 +156,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1044 **R:**1044
 
-### [Sara Luzia de Melo](../../pessoas/docentes/sara-luzia-de-melo.md)
+### [Sara Luzia de Melo](https://facom.ufu.br/pessoas/docentes/sara-luzia-de-melo)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 

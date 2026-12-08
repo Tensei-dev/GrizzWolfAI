@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/jessika-alves"
 publicado: "2019-04-17"
 atualizado: "2024-10-09"
 pessoa: {"categoria":"Técnico-Administrativo","funcao":"Assistente em Administração","cargo":"Assistente em Administração","situacao":"Ex-técnico","unidade_organizacional":"Faculdade de Computação"}
-hash: "3594eb0c74843514"
+hash: "987fb44ecc694161"
 ---
 
 # Jessika Alves
@@ -20,4 +20,4 @@ Assistente em Administração
 
 **Situação Funcional:** Ex-técnico
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)

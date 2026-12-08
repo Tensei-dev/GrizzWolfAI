@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/lasaro-jonas-camargos"
 publicado: "2018-10-05"
 atualizado: "2023-05-13"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Nível II - Doutorado - 20 horas","cargo":"Professor Associado - Nível II","situacao":"Ex-docente","titulacao":"Doutorado","regime":"20 horas","unidade_organizacional":"Faculdade de Computação","endereco":"Campus Santa Mônica - Bloco 1B - Sala 149","areas":"Computação Distribuída"}
-hash: "4683e2c5919a3ecc"
+hash: "465d27e6795802b5"
 ---
 
 # Lásaro Jonas Camargos
@@ -34,7 +34,7 @@ Anteriormente, Lásaro atuou como engenheiro de software na Microsoft Corp, EUA.
 
 Computação Distribuída
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)
 
 [Plano de Trabalho Docente](https://facom.ufu.br/system/files/conteudo/lazaro-jonas-camargo-2021_3.pdf "Plano de Trabalho Docente de Lásaro Jonas Camargos")
 

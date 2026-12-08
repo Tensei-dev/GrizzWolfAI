@@ -8,7 +8,7 @@ tags: ["facom","pessoas"]
 source: "https://facom.ufu.br/pessoas"
 atualizado: "2025-02-10"
 pessoa: {"funcao":"Professor Adjunto - Nível I - Mestrado - Dedicação Exclusiva","email":"adriano.rocha@ufu.br"}
-hash: "a475665874633107"
+hash: "eeed905d4a77b843"
 ---
 
 # Equipe
@@ -21,7 +21,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica
 
 [Currículo Lattes](http://lattes.cnpq.br/7862099925808472 "Currículo Lattes de Adriano Barbosa Silva")
 
-### [Adriano Mendonça Rocha](pessoas/docentes/adriano-mendonca-rocha.md)
+### [Adriano Mendonça Rocha](https://facom.ufu.br/pessoas/docentes/adriano-mendonca-rocha)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -33,7 +33,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1053 **R:**1053
 
-### [Alessandra Aparecida Paulino](pessoas/docentes/alessandra-aparecida-paulino.md)
+### [Alessandra Aparecida Paulino](https://facom.ufu.br/pessoas/docentes/alessandra-aparecida-paulino)
 
 Professor Adjunto - Nível II - Doutorado - Dedicação Exclusiva
 
@@ -73,7 +73,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica
 
 [Currículo Lattes](http://lattes.cnpq.br/6447885518229650 "Currículo Lattes de Amanda Cristina Davi Resende")
 
-### [Ana Cláudia Martinez](pessoas/docentes/ana-claudia-martinez.md)
+### [Ana Cláudia Martinez](https://facom.ufu.br/pessoas/docentes/ana-claudia-martinez)
 
 Professor Associado - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -93,7 +93,7 @@ Professor Adjunto - Nível IV - Dedicação Exclusiva
 
 Professor Substituto - 40 horas
 
-### [Anderson Rodrigues dos Santos](pessoas/docentes/anderson-rodrigues-dos-santos.md)
+### [Anderson Rodrigues dos Santos](https://facom.ufu.br/pessoas/docentes/anderson-rodrigues-dos-santos)
 
 Professor Associado - Nível III - Doutorado - Dedicação Exclusiva
 
@@ -179,7 +179,7 @@ Professor Substituto - 40 horas
 
 Professor Substituto - 40 horas
 
-### [Caio Augusto Rodrigues dos Santos](pessoas/docentes/caio-augusto-rodrigues-dos-santos.md)
+### [Caio Augusto Rodrigues dos Santos](https://facom.ufu.br/pessoas/docentes/caio-augusto-rodrigues-dos-santos)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -195,7 +195,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 Professor Substituto - 40 horas
 
-### [Carlos Cesar Mansur Tuma](pessoas/docentes/carlos-cesar-mansur-tuma.md)
+### [Carlos Cesar Mansur Tuma](https://facom.ufu.br/pessoas/docentes/carlos-cesar-mansur-tuma)
 
 Professor Adjunto - Nível III - Doutorado - Dedicação Exclusiva
 
@@ -215,7 +215,7 @@ Professor Substituto - 40 horas
 
 Professor Titular - Dedicação Exclusiva
 
-### [Carlos Roberto Lopes](pessoas/docentes/carlos-roberto-lopes.md)
+### [Carlos Roberto Lopes](https://facom.ufu.br/pessoas/docentes/carlos-roberto-lopes)
 
 Professor Titular - Doutorado - Dedicação Exclusiva
 
@@ -237,7 +237,7 @@ Assistente em Administração
 
 ### [Celso Corrêa dos Santos](pessoas/docentes/celso-correa-dos-santos.md)
 
-### [Christiane Regina Soares Brasil](pessoas/docentes/christiane-regina-soares-brasil.md)
+### [Christiane Regina Soares Brasil](https://facom.ufu.br/pessoas/docentes/christiane-regina-soares-brasil)
 
 Professor Associado - Nível III - Doutorado - Dedicação Exclusiva
 
@@ -253,7 +253,7 @@ Sistemas de Informação Campus Santa Mônica
 
 Professor Substituto - 40 horas
 
-### [Claudiney Ramos Tinoco](pessoas/docentes/claudiney-ramos-tinoco.md)
+### [Claudiney Ramos Tinoco](https://facom.ufu.br/pessoas/docentes/claudiney-ramos-tinoco)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -265,7 +265,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1044
 
-### [Cláudio Camargo Rodrigues](pessoas/docentes/claudio-camargo-rodrigues.md)
+### [Cláudio Camargo Rodrigues](https://facom.ufu.br/pessoas/docentes/claudio-camargo-rodrigues)
 
 Professor Adjunto - Nível IV - Mestrado - Dedicação Exclusiva
 
@@ -277,7 +277,7 @@ Ciência da Computação
 
 +55 34 3239-4180
 
-### [Daniel Antônio Furtado](pessoas/docentes/daniel-antonio-furtado.md)
+### [Daniel Antônio Furtado](https://facom.ufu.br/pessoas/docentes/daniel-antonio-furtado)
 
 Professor Adjunto - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -313,7 +313,7 @@ Técnico(a) de Laboratório - Informática
 
 +55 34 3239-4220 **R:**4220
 
-### [Daniel Stefany Duarte Caetano](pessoas/docentes/daniel-stefany-duarte-caetano.md)
+### [Daniel Stefany Duarte Caetano](https://facom.ufu.br/pessoas/docentes/daniel-stefany-duarte-caetano)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -337,7 +337,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1044 **R:**1044
 
-### [Daniele Carvalho Oliveira](pessoas/docentes/daniele-carvalho-oliveira.md)
+### [Daniele Carvalho Oliveira](https://facom.ufu.br/pessoas/docentes/daniele-carvalho-oliveira)
 
 Professor Adjunto - Nível II - Mestrado - Dedicação Exclusiva
 
@@ -359,7 +359,7 @@ Inteligência Artificial
 
 Professor Titular
 
-### [Diego Nunes Molinos](pessoas/docentes/diego-nunes-molinos.md)
+### [Diego Nunes Molinos](https://facom.ufu.br/pessoas/docentes/diego-nunes-molinos)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -401,7 +401,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1066 **R:**1066
 
-### [Eduardo Cassiano da Silva](pessoas/docentes/eduardo-cassiano-da-silva.md)
+### [Eduardo Cassiano da Silva](https://facom.ufu.br/pessoas/docentes/eduardo-cassiano-da-silva)
 
 Professor Substituto - 40 horas
 
@@ -419,7 +419,7 @@ Professor Assistente
 
 Técnico(a) de Laboratório - Informática
 
-### [Elaine Ribeiro de Faria Paiva](pessoas/docentes/elaine-ribeiro-de-faria-paiva.md)
+### [Elaine Ribeiro de Faria Paiva](https://facom.ufu.br/pessoas/docentes/elaine-ribeiro-de-faria-paiva)
 
 Professor Associado - Nível II - Doutorado - Dedicação Exclusiva
 
@@ -433,7 +433,7 @@ Ciência da Computação / Inteligência Artificial / Sistemas de Informação C
 
 [Plano de Trabalho Docente](http://www.portal.facom.ufu.br/system/files/conteudo/elaine-ribeiro-de-faria-paiva-2022_1.pdf "Plano de Trabalho Docente de Elaine Ribeiro de Faria Paiva")
 
-### [Eliana Pantaleão](pessoas/docentes/eliana-pantaleao.md)
+### [Eliana Pantaleão](https://facom.ufu.br/pessoas/docentes/eliana-pantaleao)
 
 Professor Adjunto - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -469,7 +469,7 @@ Programa de Pós-Graduação em Computação
 
 Assistente em Administração
 
-### [Esther Faria Rodrigues](https://facom.ufu.br/pessoas/tecnico-administrativos/esther-faria-rodrigues)
+### [Esther Faria Rodrigues](pessoas/tecnico-administrativos/esther-faria-rodrigues.md)
 
 Assistente em Administração
 
@@ -491,7 +491,7 @@ Professor Substituto - 40 horas
 
 Professor Substituto - 40 horas
 
-### [Fabiano Azevedo Dorça](pessoas/docentes/fabiano-azevedo-dorca.md)
+### [Fabiano Azevedo Dorça](https://facom.ufu.br/pessoas/docentes/fabiano-azevedo-dorca)
 
 Professor Associado - Nível III - Doutorado - Dedicação Exclusiva
 
@@ -503,7 +503,7 @@ Ciência da Computação / Especialização da Unidade Acadêmica / Programa de 
 
 +55 34 3239-4306
 
-### [Fabíola Souza Fernandes Pereira](pessoas/docentes/fabiola-souza-fernandes-pereira.md)
+### [Fabíola Souza Fernandes Pereira](https://facom.ufu.br/pessoas/docentes/fabiola-souza-fernandes-pereira)
 
 Professor Adjunto - Nível II - Doutorado - Dedicação Exclusiva
 
@@ -515,7 +515,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica
 
 +55 34 3810-1050
 
-### [Fernanda Maria da Cunha Santos](pessoas/docentes/fernanda-maria-da-cunha-santos.md)
+### [Fernanda Maria da Cunha Santos](https://facom.ufu.br/pessoas/docentes/fernanda-maria-da-cunha-santos)
 
 Professor Adjunto - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -561,7 +561,7 @@ Inteligência Artificial
 
 +55 34 3239-4393
 
-### [Gilberto Medeiros Nakamura](pessoas/docentes/gilberto-medeiros-nakamura.md)
+### [Gilberto Medeiros Nakamura](https://facom.ufu.br/pessoas/docentes/gilberto-medeiros-nakamura)
 
 Professor Visitante - Dedicação Exclusiva
 
@@ -609,7 +609,7 @@ Ciência da Computação / Especialização da Unidade Acadêmica / Programa de 
 
 +55 34 3239-4211
 
-### [Humberto Luiz Razente](pessoas/docentes/humberto-luiz-razente.md)
+### [Humberto Luiz Razente](https://facom.ufu.br/pessoas/docentes/humberto-luiz-razente)
 
 Professor Associado - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -625,7 +625,7 @@ Inteligência Artificial / Sistemas de Informação Campus Santa Mônica / Espec
 
 Professor Substituto - Mestrado - 20 horas
 
-### [Igor da Penha Natal](pessoas/docentes/igor-da-penha-natal.md)
+### [Igor da Penha Natal](https://facom.ufu.br/pessoas/docentes/igor-da-penha-natal)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -667,7 +667,7 @@ Ciência da Computação
 
 Professor Assistente
 
-### [Ivan da Silva Sendin](pessoas/docentes/ivan-da-silva-sendin.md)
+### [Ivan da Silva Sendin](https://facom.ufu.br/pessoas/docentes/ivan-da-silva-sendin)
 
 Professor Adjunto - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -683,7 +683,7 @@ Ciência da Computação / Especialização da Unidade Acadêmica
 
 Professor Substituto - 40 horas
 
-### [Jamil Salem Barbar](pessoas/docentes/jamil-salem-barbar.md)
+### [Jamil Salem Barbar](https://facom.ufu.br/pessoas/docentes/jamil-salem-barbar)
 
 Professor Titular - Doutorado - Dedicação Exclusiva
 
@@ -701,7 +701,7 @@ Professor Titular - Doutorado - Dedicação Exclusiva
 
 Professor Substituto - 40 horas
 
-### [Jefferson Rodrigo de Souza](pessoas/docentes/jefferson-rodrigo-de-souza.md)
+### [Jefferson Rodrigo de Souza](https://facom.ufu.br/pessoas/docentes/jefferson-rodrigo-de-souza)
 
 Professor Adjunto - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -721,7 +721,7 @@ Assistente em Administração
 
 Professor Adjunto - Dedicação Exclusiva
 
-### [João Batista Simão](pessoas/docentes/joao-batista-simao.md)
+### [João Batista Simão](https://facom.ufu.br/pessoas/docentes/joao-batista-simao)
 
 Professor Adjunto - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -733,7 +733,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1049
 
-### [João Henrique de Souza Pereira](pessoas/docentes/joao-henrique-de-souza-pereira.md)
+### [João Henrique de Souza Pereira](https://facom.ufu.br/pessoas/docentes/joao-henrique-de-souza-pereira)
 
 Professor Associado - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -845,7 +845,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica
 
 [Plano de Trabalho Docente](https://facom.ufu.br/system/files/conteudo/lazaro-jonas-camargo-2021_3.pdf "Plano de Trabalho Docente de Lásaro Jonas Camargos")
 
-### [Laurence Rodrigues do Amaral](pessoas/docentes/laurence-rodrigues-do-amaral.md)
+### [Laurence Rodrigues do Amaral](https://facom.ufu.br/pessoas/docentes/laurence-rodrigues-do-amaral)
 
 Professor Associado - Nível III - Doutorado - Dedicação Exclusiva
 
@@ -857,7 +857,7 @@ Ciência da Computação / Programa de Pós-Graduação em Computação
 
 +55 34 3823-3714
 
-### [Leandro Nogueira Couto](pessoas/docentes/leandro-nogueira-couto.md)
+### [Leandro Nogueira Couto](https://facom.ufu.br/pessoas/docentes/leandro-nogueira-couto)
 
 Professor Adjunto - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -877,7 +877,7 @@ Professor Substituto
 
 Professor Substituto - 40 horas
 
-### [Leonardo Muttoni](pessoas/docentes/leonardo-muttoni.md)
+### [Leonardo Muttoni](https://facom.ufu.br/pessoas/docentes/leonardo-muttoni)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -919,7 +919,7 @@ Professor Substituto
 
 Professor Assistente - 40 horas
 
-### [Luís Fernando Faina](pessoas/docentes/luis-fernando-faina.md)
+### [Luís Fernando Faina](https://facom.ufu.br/pessoas/docentes/luis-fernando-faina)
 
 Professor Associado - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -931,7 +931,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica / Progr
 
 +55 34 3239-4477
 
-### [Luiz Cláudio Theodoro](pessoas/docentes/luiz-claudio-theodoro.md)
+### [Luiz Cláudio Theodoro](https://facom.ufu.br/pessoas/docentes/luiz-claudio-theodoro)
 
 Professor Adjunto - Nível IV - Doutorado - 20 horas
 
@@ -953,7 +953,7 @@ Ciência da Computação
 
 [Currículo Lattes](http://lattes.cnpq.br/1933685863447788 "Currículo Lattes de Luiz Fernando Afra Brito")
 
-### [Luiz Gustavo Almeida Martins](pessoas/docentes/luiz-gustavo-almeida-martins.md)
+### [Luiz Gustavo Almeida Martins](https://facom.ufu.br/pessoas/docentes/luiz-gustavo-almeida-martins)
 
 Professor Associado - Nível II - Doutorado - Dedicação Exclusiva
 
@@ -969,7 +969,7 @@ Ciência da Computação / Inteligência Artificial / Sistemas de Informação C
 
 Professor Titular - Dedicação Exclusiva
 
-### [Marcelo de Almeida Maia](pessoas/docentes/marcelo-de-almeida-maia.md)
+### [Marcelo de Almeida Maia](https://facom.ufu.br/pessoas/docentes/marcelo-de-almeida-maia)
 
 Professor Titular - Doutorado - Dedicação Exclusiva
 
@@ -981,7 +981,7 @@ Ciência da Computação / Especialização da Unidade Acadêmica / Programa de 
 
 +55 34 3239-4306
 
-### [Marcelo Keese Albertini](pessoas/docentes/marcelo-keese-albertini.md)
+### [Marcelo Keese Albertini](https://facom.ufu.br/pessoas/docentes/marcelo-keese-albertini)
 
 Professor Associado - Nível III - Doutorado - 20 horas
 
@@ -997,7 +997,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica / Progr
 
 Dedicação Exclusiva
 
-### [Marcelo Zanchetta do Nascimento](pessoas/docentes/marcelo-zanchetta-do-nascimento.md)
+### [Marcelo Zanchetta do Nascimento](https://facom.ufu.br/pessoas/docentes/marcelo-zanchetta-do-nascimento)
 
 Professor Titular - Doutorado - Dedicação Exclusiva
 
@@ -1009,7 +1009,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica / Espec
 
 +55 34 3239-4531
 
-### [Márcia Aparecida Fernandes](pessoas/docentes/marcia-aparecida-fernandes.md)
+### [Márcia Aparecida Fernandes](https://facom.ufu.br/pessoas/docentes/marcia-aparecida-fernandes)
 
 Professor Titular - Doutorado - Dedicação Exclusiva
 
@@ -1029,7 +1029,7 @@ Professor Substituto - 40 horas
 
 ### [Marcos Pereira Barros](pessoas/docentes/marcos-pereira-barros.md)
 
-### [Maria Adriana Vidigal de Lima](pessoas/docentes/maria-adriana-vidigal-de-lima.md)
+### [Maria Adriana Vidigal de Lima](https://facom.ufu.br/pessoas/docentes/maria-adriana-vidigal-de-lima)
 
 Professor Associado - Nível III - Doutorado - Dedicação Exclusiva
 
@@ -1045,7 +1045,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica
 
 Professor Assistente - Dedicação Exclusiva
 
-### [Maria Camila Nardini Barioni](pessoas/docentes/maria-camila-nardini-barioni.md)
+### [Maria Camila Nardini Barioni](https://facom.ufu.br/pessoas/docentes/maria-camila-nardini-barioni)
 
 Professor Titular - Doutorado - Dedicação Exclusiva
 
@@ -1061,7 +1061,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica / Espec
 
 Secretário(a) da Direção
 
-### [Maria Eduarda Naves Saravy](pessoas/tecnico-administrativos/maria-eduarda-naves-saravy.md)
+### [Maria Eduarda Naves Saravy](https://facom.ufu.br/pessoas/tecnico-administrativos/maria-eduarda-naves-saravy)
 
 Assistente em Administração
 
@@ -1083,7 +1083,7 @@ Professor Substituto - 40 horas
 
 Professor Substituto - 40 horas
 
-### [Mauricio Cunha Escarpinati](pessoas/docentes/mauricio-cunha-escarpinati.md)
+### [Mauricio Cunha Escarpinati](https://facom.ufu.br/pessoas/docentes/mauricio-cunha-escarpinati)
 
 Professor Associado - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -1143,7 +1143,7 @@ Professor Substituto - 40 horas
 
 Professor Substituto - 40 horas
 
-### [Paulo Henrique Ribeiro Gabriel](pessoas/docentes/paulo-henrique-ribeiro-gabriel.md)
+### [Paulo Henrique Ribeiro Gabriel](https://facom.ufu.br/pessoas/docentes/paulo-henrique-ribeiro-gabriel)
 
 Professor Associado - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -1171,7 +1171,7 @@ Técnico(a) de Laboratório - Informática
 
 +55 34 3810-1066
 
-### [Paulo Rodolfo da Silva Leite Coelho](pessoas/docentes/paulo-rodolfo-da-silva-leite-coelho.md)
+### [Paulo Rodolfo da Silva Leite Coelho](https://facom.ufu.br/pessoas/docentes/paulo-rodolfo-da-silva-leite-coelho)
 
 Professor Associado - Nível II - Doutorado - Dedicação Exclusiva
 
@@ -1201,7 +1201,7 @@ Dedicação Exclusiva
 
 Professor Adjunto - Dedicação Exclusiva
 
-### [Rafael Dias Araújo](pessoas/docentes/rafael-dias-araujo.md)
+### [Rafael Dias Araújo](https://facom.ufu.br/pessoas/docentes/rafael-dias-araujo)
 
 Professor Adjunto - Nível III - Doutorado - Dedicação Exclusiva
 
@@ -1213,7 +1213,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica / Progr
 
 +55 34 3239-4211
 
-### [Rafael Pasquini](pessoas/docentes/rafael-pasquini.md)
+### [Rafael Pasquini](https://facom.ufu.br/pessoas/docentes/rafael-pasquini)
 
 Professor Associado - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -1257,7 +1257,7 @@ Professor Substituto - Mestrado - 40 horas
 
 ### [Renato Alves Pereira Terceiro](pessoas/tecnico-administrativos/renato-alves-pereira-terceiro.md)
 
-### [Renato Aparecido Pimentel da Silva](pessoas/docentes/renato-aparecido-pimentel-da-silva.md)
+### [Renato Aparecido Pimentel da Silva](https://facom.ufu.br/pessoas/docentes/renato-aparecido-pimentel-da-silva)
 
 Professor Adjunto - Nível IV - Doutorado - Dedicação Exclusiva
 
@@ -1277,7 +1277,7 @@ Assistente em Administração
 
 +55 34 3239-4437
 
-### [Renato de Aquino Lopes](pessoas/docentes/renato-de-aquino-lopes.md)
+### [Renato de Aquino Lopes](https://facom.ufu.br/pessoas/docentes/renato-de-aquino-lopes)
 
 Professor Associado - Nível II - Doutorado - Dedicação Exclusiva
 
@@ -1329,7 +1329,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica / Progr
 
 Professor Substituto - 40 horas
 
-### [Roberto Júnio Silva Caetano](pessoas/docentes/roberto-junio-silva-caetano.md)
+### [Roberto Júnio Silva Caetano](https://facom.ufu.br/pessoas/docentes/roberto-junio-silva-caetano)
 
 Professor Substituto - Mestrado - 40 horas
 
@@ -1341,7 +1341,7 @@ Sistemas de Informação Campus Santa Mônica
 
 +55 34 3239-4393 **R:**4393
 
-### [Rodrigo Sanches Miani](pessoas/docentes/rodrigo-sanches-miani.md)
+### [Rodrigo Sanches Miani](https://facom.ufu.br/pessoas/docentes/rodrigo-sanches-miani)
 
 Professor Associado - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -1365,7 +1365,7 @@ Sistemas de Informação Campus Monte Carmelo
 
 +55 34 3810-1044 **R:**1044
 
-### [Ronaldo Castro de Oliveira](pessoas/docentes/ronaldo-castro-de-oliveira.md)
+### [Ronaldo Castro de Oliveira](https://facom.ufu.br/pessoas/docentes/ronaldo-castro-de-oliveira)
 
 Professor Associado - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -1389,7 +1389,7 @@ Administrador - Especialização
 
 Dedicação Exclusiva
 
-### [Sara Luzia de Melo](pessoas/docentes/sara-luzia-de-melo.md)
+### [Sara Luzia de Melo](https://facom.ufu.br/pessoas/docentes/sara-luzia-de-melo)
 
 Professor Assistente - Nível I - Doutorado - Dedicação Exclusiva
 
@@ -1461,7 +1461,7 @@ Ciência da Computação / Sistemas de Informação Campus Santa Mônica
 
 +55 34 3239-4220 **R:**4220
 
-### [Stéphane Julia](pessoas/docentes/stephane-julia.md)
+### [Stéphane Julia](https://facom.ufu.br/pessoas/docentes/stephane-julia)
 
 Professor Titular - Doutorado - Dedicação Exclusiva
 
@@ -1501,7 +1501,7 @@ Sistemas de Informação Campus Santa Mônica
 
 [Currículo Lattes](http://lattes.cnpq.br/3301985425227294 "Currículo Lattes de Thiago Henrique Pereira Silva")
 
-### [Thiago Pirola Ribeiro](pessoas/docentes/thiago-pirola-ribeiro.md)
+### [Thiago Pirola Ribeiro](https://facom.ufu.br/pessoas/docentes/thiago-pirola-ribeiro)
 
 Professor Associado - Nível II - Doutorado - Dedicação Exclusiva
 

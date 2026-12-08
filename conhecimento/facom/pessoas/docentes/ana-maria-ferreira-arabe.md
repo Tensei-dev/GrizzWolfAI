@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Ana Maria Ferreira Árabe"
-description: "Professor Adjunto - Nível IV - Dedicação Exclusiva Cargo: Professor Adjunto - Nível IV Situação Funcional: Aposentado Data de ingresso: 01/01/1978 (48 anos, 10 meses, 18 dias) Regime de Trabalho:…"
+description: "Professor Adjunto - Nível IV - Dedicação Exclusiva Cargo: Professor Adjunto - Nível IV Situação Funcional: Aposentado Data de ingresso: 01/01/1978 (48 anos, 11 meses, 7 dias) Regime de Trabalho:…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/ana-maria-ferreira-arabe"
 publicado: "2024-12-06"
 atualizado: "2025-02-27"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto - Nível IV - Dedicação Exclusiva","cargo":"Professor Adjunto - Nível IV","situacao":"Aposentado","regime":"Dedicação Exclusiva","unidade_organizacional":"Faculdade de Computação"}
-hash: "ae18bbb67956c5ac"
+hash: "089d92c9032f52a6"
 ---
 
 # Ana Maria Ferreira Árabe
@@ -20,8 +20,8 @@ Professor Adjunto - Nível IV - Dedicação Exclusiva
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 01/01/1978 (48 anos, 10 meses, 18 dias)
+**Data de ingresso:** 01/01/1978 (48 anos, 11 meses, 7 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)

@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/william-chaves-de-souza-carvalho"
 publicado: "2018-10-11"
 atualizado: "2026-03-03"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto - Nível I - Mestrado - Dedicação Exclusiva","cargo":"Professor Adjunto - Nível I","situacao":"Em exercício","titulacao":"Mestrado","regime":"Dedicação Exclusiva","unidade_organizacional":"Faculdade de Computação","endereco":"Campus Santa Mônica - Bloco 1B - Sala 148","email":"william.carvalho@ufu.br","areas":"Tem experiência na área de Ciência da Computação com ênfase em Metodologia e Técnicas da Computação, atuando principalmente nos seguintes temas: Processo de Desenvolvimento, Engenharia de Sotware, Produtividade, Paradigma Tradicional, Paradigma Ágil e Qualidade."}
-hash: "25182a15c4c27f1f"
+hash: "63ef140345c519ac"
 ---
 
 # William Chaves de Souza Carvalho
@@ -34,7 +34,7 @@ Atualmente é professor com dedicação exclusiva da Faculdade de Computação d
 
 Tem experiência na área de Ciência da Computação com ênfase em Metodologia e Técnicas da Computação, atuando principalmente nos seguintes temas: Processo de Desenvolvimento, Engenharia de Sotware, Produtividade, Paradigma Tradicional, Paradigma Ágil e Qualidade.
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)
 
 [Plano de Trabalho Docente](http://www.portal.facom.ufu.br/system/files/conteudo/william-chaves-de-souza-carvalho-2021_1.pdf "Plano de Trabalho Docente de William Chaves de Souza Carvalho")
 

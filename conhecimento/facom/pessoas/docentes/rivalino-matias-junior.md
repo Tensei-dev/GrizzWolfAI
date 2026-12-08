@@ -7,9 +7,9 @@ secao: "pessoas"
 tags: ["facom","pessoas"]
 source: "https://facom.ufu.br/pessoas/docentes/rivalino-matias-junior"
 publicado: "2018-10-10"
-atualizado: "2026-06-10"
+atualizado: "2026-11-25"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Nível I - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado - Nível I","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","unidade_organizacional":"Faculdade de Computação","endereco":"Campus Santa Mônica - Bloco 1B - Sala 129","email":"rivalino@ufu.br","areas":"Dentre suas principais atividades, atualmente realiza pesquisas na área de engenharia de confiabilidade de software, com ênfase para confiabilidade de sistemas operacionais."}
-hash: "4c9e56402aa1352e"
+hash: "d72e396d094acf29"
 ---
 
 # Rivalino Matias Júnior
@@ -39,7 +39,7 @@ Além das atividades acadêmicas, atuou na indústria de TI por mais de 15 anos,
 
 Dentre suas principais atividades, atualmente realiza pesquisas na área de engenharia de confiabilidade de software, com ênfase para confiabilidade de sistemas operacionais.
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)
 
 [Currículo Lattes](http://lattes.cnpq.br/3034950214458518 "Currículo Lattes de Rivalino Matias Júnior")
 
@@ -48,6 +48,8 @@ Dentre suas principais atividades, atualmente realiza pesquisas na área de enge
 +55 34 3239-4528
 
 Planos de Trabalho
+
+[2026 - 2º semestre](https://sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5Qb1Egw6GkFTw0R_pPgIZ-iU0cWeDrDPZ58b_FTtMT_s95JpyJkvDX4OnHwXDN1F51GDaVZVcQlkSkej4DQf6l8 "Plano de Trabalho Docente de Rivalino Matias Júnior")
 
 [2026 - 1º semestre](https://sei.ufu.br/sei/modulos/pesquisa/md_pesq_documento_consulta_externa.php?9LibXMqGnN7gSpLFOOgUQFziRouBJ5VnVL5b7-UrE5T3pBiRkTX-GnLRlriSpwGkfDW_DT48miWSpa5CDh3vMF7FFngPWxjS4O-LYF_yKqzumWn-s0ZApaTA-7WQJbNv "Plano de Trabalho Docente de Rivalino Matias Júnior")
 

@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Flávio de Oliveira Silva"
-description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Ex-docente Titulação: Doutorado Data de ingresso: 01/10/2008 (18 anos, 1 mês, 18 dias) Regime de…"
+description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Ex-docente Titulação: Doutorado Data de ingresso: 01/10/2008 (18 anos, 2 meses, 7 dias) Regime de…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/flavio-de-oliveira-silva"
 publicado: "2018-10-05"
 atualizado: "2025-02-05"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado","situacao":"Ex-docente","titulacao":"Doutorado","regime":"Dedicação Exclusiva","unidade_organizacional":"Faculdade de Computação","endereco":"Campus Santa Mônica - Bloco 1B - Sala 138","areas":"Experiência e formação nas seguintes áreas do conhecimento: Protocolos; XML; Web Services; Redes de Computadores; Engenharia de Software; Padrões de Projeto; Projeto e Desenvolvimento do software; Planejamento e Gerência de Projetos; CMMI; Banco de Dados; Sistemas Operacionais; Estrutura de Dados; Programação Orientada a Objetos; Programação Funcional; Computação Gráfica. Experiência como administrador e desenvolvedor utilizando os seguintes bancos de dados: MS Access; MS SqlServer; MySQL e Oracle. Utilização das seguintes tecnologias de acesso: ODBC; DAO e ADO; JDBC; Hibernate. Experiência em"}
-hash: "e94191a80b26f387"
+hash: "e12df3cb044da808"
 ---
 
 # Flávio de Oliveira Silva
@@ -22,7 +22,7 @@ Professor Associado - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 01/10/2008 (18 anos, 1 mês, 18 dias)
+**Data de ingresso:** 01/10/2008 (18 anos, 2 meses, 7 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 
@@ -34,7 +34,7 @@ Engenheiro e Analista de Sistemas, com 15 anos de experiência em desenvolviment
 
 Experiência e formação nas seguintes áreas do conhecimento: Protocolos; XML; Web Services; Redes de Computadores; Engenharia de Software; Padrões de Projeto; Projeto e Desenvolvimento do software; Planejamento e Gerência de Projetos; CMMI; Banco de Dados; Sistemas Operacionais; Estrutura de Dados; Programação Orientada a Objetos; Programação Funcional; Computação Gráfica. Experiência como administrador e desenvolvedor utilizando os seguintes bancos de dados: MS Access; MS SqlServer; MySQL e Oracle. Utilização das seguintes tecnologias de acesso: ODBC; DAO e ADO; JDBC; Hibernate. Experiência em desenvolvimento de sistemas utilizando as linguagens: C++, Visual Basic, Delphi, Lisp, Java (J2EE) e .NET. Experiência em CAD/CAE e GIS e desenvolvimento de soluções utilizado plataformas como AUTOCAD, AUTOCAD MAP e MAPGUIDE.
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)
 
 [Plano de Trabalho Docente](http://www.portal.facom.ufu.br/system/files/conteudo/flavio-de-oliveira-silva-2022_1.pdf "Plano de Trabalho Docente de Flávio de Oliveira Silva")
 

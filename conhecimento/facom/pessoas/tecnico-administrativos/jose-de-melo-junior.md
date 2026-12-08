@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/jose-de-melo-junio
 publicado: "2018-10-11"
 atualizado: "2023-01-31"
 pessoa: {"categoria":"Técnico-Administrativo","funcao":"Técnico(a) de Laboratório - Informática","cargo":"Técnico(a) de Laboratório - Informática","situacao":"Em exercício","unidade_organizacional":"Faculdade de Computação","endereco":"Campus Santa Mônica - Bloco 1B - Sala 216","email":"jmeloj@ufu.br"}
-hash: "a84f352c05a2367c"
+hash: "4a1e22f00bee8997"
 ---
 
 # José de Melo Júnior
@@ -26,7 +26,7 @@ Possui graduação em Licenciatura Fisica pela Universidade Federal de Uberlând
 
 Atualmente é técnico de laboratório da Universidade Federal de Uberlândia.
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)
 
 [Currículo Lattes](http://lattes.cnpq.br/7278683738856293 "Currículo Lattes de José de Melo Júnior")
 

@@ -8,7 +8,7 @@ tags: ["facom","empresas-juniores"]
 source: "https://facom.ufu.br/empresas-juniores"
 publicado: "2018-04-05"
 atualizado: "2025-08-09"
-hash: "c32fd16f21b2ed2b"
+hash: "7c188440ff4ed2e0"
 ---
 
 # Empresa Jr - ASCII
@@ -28,6 +28,6 @@ Para conhecer mais sobre a **ASCII,** contate-nos:
 -   **E-mail:** [asciiej@gmail.com](mailto:asciiej@gmail.com)
 -   **Website:** [www.asciiej.com.br](http://www.asciiej.com.br/)
 -   **Telefone:** (34) 3239-4054
--   **Coordenador:** [Marcelo de Almeida Maia](pessoas/docentes/marcelo-de-almeida-maia.md)
+-   **Coordenador:** [Marcelo de Almeida Maia](https://facom.ufu.br/pessoas/docentes/marcelo-de-almeida-maia)
 
 **Tópicos:** [empresa júnior](https://facom.ufu.br/tags/empresa-junior), [empresa jr](https://facom.ufu.br/tags/empresa-jr), [TechMob](https://facom.ufu.br/tags/techmob)

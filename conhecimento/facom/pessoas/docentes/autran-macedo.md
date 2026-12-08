@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Autran Macedo"
-description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Aposentado Titulação: Doutorado Data de ingresso: 14/10/1988 (38 anos, 1 mês, 5 dias) Regime de…"
+description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Aposentado Titulação: Doutorado Data de ingresso: 14/10/1988 (38 anos, 1 mês, 24 dias) Regime de…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/autran-macedo"
 publicado: "2018-09-27"
 atualizado: "2025-02-27"
 pessoa: {"categoria":"Docente","funcao":"Professor Titular - Doutorado - Dedicação Exclusiva","cargo":"Professor Titular","situacao":"Aposentado","titulacao":"Doutorado","regime":"Dedicação Exclusiva","unidade_organizacional":"Faculdade de Computação","endereco":"Campus Santa Mônica - Bloco 1B - Sala 141","areas":"Professor da Universidade Federal de Uberlândia, tem experiência na área de Ciência da Computação, com ênfase em Engenharia de Software, atuando principalmente nos seguintes temas: Workflow, Verificação de Modelos (Symbolic Model Checking), Software Livre. Também tem interesse em problemas de escalonamento (Scheduling) e Engenharia de Software: Verificação Formal de Programas em C."}
-hash: "ec8821d71d24e920"
+hash: "2b4ecb7c6de1d2c7"
 ---
 
 # Autran Macedo
@@ -22,7 +22,7 @@ Professor Titular - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 14/10/1988 (38 anos, 1 mês, 5 dias)
+**Data de ingresso:** 14/10/1988 (38 anos, 1 mês, 24 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 
@@ -34,7 +34,7 @@ Possui graduação em Tecnologia Em Processamento de Dados pela Universidade de 
 
 Professor da Universidade Federal de Uberlândia, tem experiência na área de Ciência da Computação, com ênfase em Engenharia de Software, atuando principalmente nos seguintes temas: Workflow, Verificação de Modelos (Symbolic Model Checking), Software Livre. Também tem interesse em problemas de escalonamento (Scheduling) e Engenharia de Software: Verificação Formal de Programas em C.
 
-**Unidade Organizacional:** [Faculdade de Computação](../../unidades/unidade-academica/faculdade-de-computacao.md)
+**Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)
 
 [Plano de Trabalho Docente](http://www.portal.facom.ufu.br/system/files/conteudo/autran-macedo-2022_1.pdf "Plano de Trabalho Docente de Autran Macedo")
 

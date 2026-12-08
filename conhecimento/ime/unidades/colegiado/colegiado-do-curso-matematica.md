@@ -7,8 +7,8 @@ secao: "unidades"
 tags: ["ime","unidades"]
 source: "https://ime.ufu.br/unidades/colegiado/colegiado-do-curso-matematica"
 publicado: "2019-10-08"
-atualizado: "2026-09-24"
-hash: "e5fe3e04df90ae47"
+atualizado: "2026-12-08"
+hash: "0631664db1af2b3a"
 ---
 
 # Colegiado do Curso Matemática
@@ -27,7 +27,7 @@ São atribuições do Colegiado: cumprir e fazer cumprir as normas da graduaçã
 
 **Representante Docente:** [Rafael Alves Figueiredo](../../pessoas/docentes/rafael-alves-figueiredo.md) (05/05/2025 a 05/05/2027)
 
-**Representante Docente:** [Rafael Antônio Rossato](../../pessoas/docentes/rafael-antonio-rossato.md) (04/12/2024 a 03/12/2026)
+**Representante Docente:** [Santos Alberto Enriquez Remigio](../../pessoas/docentes/santos-alberto-enriquez-remigio.md) (04/12/2026 a 03/12/2028)
 
 **Representante Discente:** [Elmira Rosa Silva de Melo](http://lattes.cnpq.br/8665138980380724) (17/11/2025 a 16/11/2026)
 
