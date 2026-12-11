@@ -7,35 +7,52 @@ secao: "unidades"
 tags: ["ime","unidades"]
 source: "https://ime.ufu.br/unidades/curso/curso-de-graduacao-matematica"
 publicado: "2019-10-08"
-atualizado: "2025-03-13"
-hash: "3c6548910d24dfb0"
+atualizado: "2026-12-10"
+hash: "18d72f96c775ba5f"
 ---
 
 # Curso de Graduação Matemática
 
 **Sobre o curso:**
 
-O Curso de Graduação em Matemática da UFU existe desde 1972 e vem se caracterizando por um nível de excelência que o coloca entre os melhores do país. Possui duas modalidades, Licenciatura e Bacharelado, é gratuito, oferecido em único turno, sempre pela manhã ou sempre à tarde. Alunos com bom rendimento escolar têm possibilidade de obter bolsas de estudos em diversos projetos institucionais e de iniciação científica. Os currículos são estruturados de modo que o aluno desenvolva sua capacidade de expressar-se escrita e oralmente com clareza e precisão e seja capaz de utilizar novas idéias e tecnologias na análise de uma situação-problema, através do rigor lógico-científico, estabelecendo relações entre a Matemática e outras áreas do conhecimento. Possibilita ao egresso participar de programas de formação continuada, realizar estudos de pós-graduação, trabalhar na interface da Matemática com outros campos de saber. O curso oferece uma formação abrangente, necessária ao entendimento do impacto das soluções encontradas num contexto global e social, proporciona uma sólida formação de Matemática, preparando os educandos para enfrentar os desafios das rápidas transformações da sociedade, do mercado de trabalho e das condições do exercício profissional.
+O Curso de Graduação em Matemática da UFU existe desde 1972 e vem se caracterizando por um nível de excelência que o coloca entre os melhores do país.
 
-O Curso conta com corpo docente altamente qualificado de pesquisadores em diversas áreas do conhecimento, possui um amplo laboratório de cálculo numérico e simbólico, com capacidade de treinamento para até 30 alunos, operando em máquinas individuais simultaneamente e um laboratório de matemática com capacidade para 25 alunos, equipado com uma grande variedade de softwares educativos e jogos matemáticos. Possui também um ambiente equipado para videoconferências e salas aulas com equipamentos audiovisuais e de projeção que permitem a utilização de recursos de informática no processo de ensino e aprendizagem.    [Video de apresentação do Curso de Matemática](http://www.youtube.com/watch?v=TVbsRtPX95A)
+A partir de 2027, o Curso de Graduação em Matemática adota uma nova estrutura curricular, unindo sua sólida tradição científica às exigências tecnológicas, sociais e educacionais contemporâneas. O ingresso segue no modelo de Área Básica de Ingresso (ABI), porém com **entrada anual**, via **SISU** e no **turno vespertino**. Ao longo do primeiro ano, os estudantes cursam uma base comum e vivenciam práticas que auxiliam em uma escolha madura e consciente. Transversal a todo o curso, promove-se uma formação crítica, ética e humanística, preparando profissionais conscientes de seu papel transformador na sociedade. **Ao final do primeiro ano, o estudante opta por um dos três percursos formativos**, todos com forte preparação para a continuidade dos estudos em nível de pós-graduação (Mestrado e Doutorado):
 
- [Video Resumido](http://www.youtube.com/watch?v=K2VG-y4wp_U)
+-   **Licenciatura em Matemática:** Desenvolve um perfil docente crítico e reflexivo para atuar na Educação Básica. Seu diferencial é a aproximação precoce com a realidade escolar por meio de seis estágios supervisionados progressivos e disciplinas inovadoras, como Pensamento Computacional e Ludicidade no Ensino. Além da docência na escola, a sólida formação científica e pedagógica habilita o licenciado a atuar em centros de pesquisa, editoras, consultorias educacionais e no desenvolvimento de novas tecnologias educacionais, dentre outras possibilidades.
 
-**Perfil profissional:** A Matemática está hoje em praticamente em todas as áreas do conhecimento humano, que vai desde a prospecção e extração de petróleo, desenvolvimento de tecnologias de vanguarda, aplicações nas ciências sociais, da saúde e meio ambiente, a pesquisas de novas alternativas na busca da cura para o câncer. Portanto, as áreas de atuação e as oportunidades para o bacharel em Matemática são imensas. Paralelamente, o licenciado em Matemática acompanha a evolução das ciências pedagógicas e da Matemática a fim de desenvolver modernas estratégias de ensino que favoreçam a criatividade, a autonomia e a flexibilidade do pensamento matemático. O Bacharel em Matemática pode atuar principalmente como pesquisador e professor de ensino superior. Pode também desenvolver pesquisas em Matemática ou em áreas afins, contribuindo de forma original para o avanço da matemática pura ou aplicada, interagindo com equipes multidisciplinares de engenheiros, físicos, economistas, biólogos e outros profissionais. O licenciado em Matemática atua na formação do cidadão capacitando-o a compreender e transformar a realidade social, cultural, econômica e política brasileira, transmitindo adequadamente aos alunos do Ensino Básico conceitos de matemática, habilitando-os para o raciocínio lógico e ágil, fazendo da escola um espaço de criação e reflexão, onde novos conhecimentos são gerados e modificados continuamente, contribuindo para a realização de projetos coletivos.
+-   **Bacharelado em Matemática:** Oferece uma base teórica profunda e rigorosa, sobretudo em Álgebra, Análise e Geometria. Embora seja a rota ideal para quem deseja se debruçar sobre a pesquisa teórica pura, esse percurso confere uma sólida capacidade analítica e de modelagem abstrata altamente valorizada pelo mercado de trabalho contemporâneo, permitindo ao bacharel atuar com destaque em setores como o financeiro, estatístico, industrial e de engenharia.
+
+-   **Bacharelado em Matemática Aplicada à Tecnologia e Inovação:** Oferece uma formação interdisciplinar que conecta os fundamentos matemáticos às ferramentas computacionais de ponta. O percurso é voltado à resolução de problemas complexos do mundo real, com foco em Inteligência Artificial, Ciência de Dados, programação e otimização. Prepara o egresso para liderar soluções diretamente no ecossistema de inovação, empresas e startups, além de pavimentar um caminho natural para a pesquisa avançada na pós-graduação em áreas tecnológicas.
+
+Independentemente do percurso escolhido, os estudantes contam com um corpo docente de excelência composto por doutores, inserção em projetos de extensão que conectam a universidade à comunidade e uma infraestrutura que contribuiu para sua formação.
+
+**Perfil profissional:**
+
+Independentemente do percurso formativo escolhido, o egresso do Curso de Graduação em Matemática do IME/UFU terá uma formação técnico-científica sólida, crítica, ética e humanística. O currículo prepara o estudante para exercer autonomia intelectual, atuar de maneira colaborativa em equipes multidisciplinares, utilizar tecnologias de forma responsável e intervir na realidade social de forma consciente e transformadora. Além dessa base comum compartilhada, nas especificidades de cada grau, pode-se destacar que:
+
+-   **Licenciatura em Matemática:** O egresso estará apto a atuar como professor na Educação Básica, mobilizando conhecimentos matemáticos e didático-pedagógicos da Educação Matemática. Sua formação prioriza a transposição didática, o uso pedagógico de tecnologias digitais, a postura investigativa sobre a própria prática docente e o compromisso com a educação inclusiva e a equidade.
+-   **Bacharelado em Matemática:** O egresso terá domínio aprofundado dos fundamentos teóricos da Matemática, com elevada capacidade de abstração, raciocínio lógico e elaboração de demonstrações rigorosas. Estará preparado para atuar na pesquisa científica, articulando Álgebra, Análise e Geometria/Topologia, ingressar na pós-graduação e aplicar a Matemática na solução de problemas em diferentes campos do saber.
+-   **Bacharelado em Matemática Aplicada à Tecnologia e Inovação:** O egresso será um profissional capacitado para integrar Matemática Analítica, Matemática Computacional e ferramentas tecnológicas na modelagem e resolução de problemas complexos do mundo real. Estará preparado para analisar grandes volumes de dados, construir e avaliar algoritmos e atuar na interface entre ciência, indústria e inovação, em áreas como Inteligência Artificial, Ciência de Dados, sistemas inteligentes e análise preditiva.
+
+**Perfil do ingressante:**
+
+O curso de Matemática acolhe estudantes curiosos, criativos e motivados a compreender o mundo por meio do raciocínio lógico e da investigação. Mais do que um domínio prévio aprofundado de conteúdos, busca-se um perfil com disposição para enfrentar desafios, questionar, trabalhar de forma colaborativa e desenvolver a autonomia nos estudos.
+Espera-se que o ingressante tenha interesse em explorar problemas, seja na educação e na comunicação do conhecimento, na pesquisa científica ou na busca por soluções tecnológicas e inovadoras. Para apoiar essa trajetória desde o início, o curso oferece uma formação gradual e estruturada, com ações de acolhimento, nivelamento e acompanhamento pedagógico, garantindo que todo estudante dedicado tenha condições reais de construir sua caminhada acadêmica e profissional com sucesso.
 
 **Habilitação:** Bacharelado, Licenciatura
 
 **Regime acadêmico:** Semestral
 
-**Turno de oferta:** Integral
+**Turno de oferta:** Vespertino
 
 **Duração:** 4 anos
 
-**Prazo mínimo:** 3 anos
+**Prazo mínimo:** 4 anos
 
-**Prazo máximo:** 7 anos
+**Prazo máximo:** 6 anos
 
-**Número de vagas oferecidas:** 40
+**Número de vagas oferecidas:** 70
 
 **Ato autorizativo:** Decreto no 62.293, de 22 de Fevereiro de 1968
 
@@ -65,3 +82,6 @@ Uberlândia - MG - CEP 38408-100
 | --- | --- |
 | [decreto\_de\_reconhecimento\_do\_curso\_de\_matematica.pdf](https://ime.ufu.br/system/files/conteudo/decreto_de_reconhecimento_do_curso_de_matematica.pdf) | 44.1 KB |
 | [decreto\_autorizacao\_curso\_matematica\_ufu.pdf](https://ime.ufu.br/system/files/conteudo/decreto_autorizacao_curso_matematica_ufu.pdf) | 83.72 KB |
+| [RESOLUÇÃO CONSUN Nº 150, DE 26 DE OUTUBRO DE 2026](https://ime.ufu.br/system/files/conteudo/sei_7865127_resolucao_150_lm.pdf "sei_7865127_resolucao_150_lm.pdf") | 100.31 KB |
+| [RESOLUÇÃO CONSUN Nº 149, DE 26 DE OUTUBRO DE 2026](https://ime.ufu.br/system/files/conteudo/sei_7865079_resolucao_149_bm.pdf "sei_7865079_resolucao_149_bm.pdf") | 82.56 KB |
+| [RESOLUÇÃO CONSUN Nº 148, DE 26 DE OUTUBRO DE 2026](https://ime.ufu.br/system/files/conteudo/sei_7937260_resolucao_148_bmati.pdf "sei_7937260_resolucao_148_bmati.pdf") | 95.13 KB |
