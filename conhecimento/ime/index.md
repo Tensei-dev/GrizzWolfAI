@@ -311,9 +311,10 @@ source: "https://ime.ufu.br"
 - [Sandra Valéria Denardi](pessoas/tecnico-administrativos/sandra-valeria-denardi.md) — Assistente em Administração Cargo: Assistente em Administração Situação Funcional: Em exercício Unidade Organizacional: Instituto de Matemática e Estatística sandradenardi@ufu.br +55 34 3239-4394…
 - [Sandreana Poliana Silva](pessoas/tecnico-administrativos/sandreana-poliana-silva.md) — Secretário(a) - Mestrado Cargo: Secretário(a) Situação Funcional: Em exercício Titulação: Mestrado Data de ingresso: 13/05/2025 (1 ano, 6 meses, 24 dias) Currículo Lattes cocest@ufu.br +55 34…
 
-## projetos-e-eventos (1)
+## projetos-e-eventos (2)
 
 - [Projetos e Eventos](projetos-e-eventos.md)
+- [REME – Remodelando sua Empresa com Matemática e Estatística](projetos-e-eventos/reme-remodelando-sua-empresa-com-matematica-e-estatistica.md) — Acesse clicando abaixo!
 
 ## regimento (1)
 
