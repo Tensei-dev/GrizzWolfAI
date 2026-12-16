@@ -314,7 +314,7 @@ source: "https://ime.ufu.br"
 ## projetos-e-eventos (2)
 
 - [Projetos e Eventos](projetos-e-eventos.md)
-- [REME – Remodelando sua Empresa com Matemática e Estatística](projetos-e-eventos/reme-remodelando-sua-empresa-com-matematica-e-estatistica.md) — Acesse clicando abaixo!
+- [REME – Remodelando sua Empresa com Matemática e Estatística](projetos-e-eventos/reme-remodelando-sua-empresa-com-matematica-e-estatistica.md) — O REME (Remodelando sua Empresa com Matemática e Estatística) é um projeto de extensão do Instituto de Matemática e Estatística da UFU, criado em 2024 e vinculado ao Programa de Pós-Graduação em…
 
 ## regimento (1)
 
