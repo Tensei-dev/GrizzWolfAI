@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "André Moura do Nascimento"
-description: "Administrador Cargo: Administrador Situação Funcional: Ex-técnico Data de ingresso: 25/08/2022 (4 anos, 3 meses, 13 dias) Unidade Organizacional: Secretaria da Faculdade de Computação"
+description: "Administrador Cargo: Administrador Situação Funcional: Ex-técnico Data de ingresso: 25/08/2022 (4 anos, 3 meses, 17 dias) Unidade Organizacional: Secretaria da Faculdade de Computação"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/andre-moura-do-nas
 publicado: "2022-11-17"
 atualizado: "2025-09-26"
 pessoa: {"categoria":"Técnico-Administrativo","funcao":"Administrador","cargo":"Administrador","situacao":"Ex-técnico","unidade_organizacional":"Secretaria da Faculdade de Computação"}
-hash: "31be60ef388effb2"
+hash: "fdcee4d3da7a7d56"
 ---
 
 # André Moura do Nascimento
@@ -20,6 +20,6 @@ Administrador
 
 **Situação Funcional:** Ex-técnico
 
-**Data de ingresso:** 25/08/2022 (4 anos, 3 meses, 13 dias)
+**Data de ingresso:** 25/08/2022 (4 anos, 3 meses, 17 dias)
 
 **Unidade Organizacional:** [Secretaria da Faculdade de Computação](../../secretaria.md)

@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Wendel Alexandre Xavier de Melo"
-description: "Professor Adjunto - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Ex-docente Titulação: Doutorado Data de ingresso: 09/05/2017 (9 anos, 6 meses, 25 dias) Regime de…"
+description: "Professor Adjunto - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Ex-docente Titulação: Doutorado Data de ingresso: 09/05/2017 (9 anos, 7 meses, 2 dias) Regime de…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/wendel-alexandre-xavier-de-melo"
 publicado: "2018-10-11"
 atualizado: "2024-11-18"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto - Doutorado - Dedicação Exclusiva","cargo":"Professor Adjunto","situacao":"Ex-docente","titulacao":"Doutorado","regime":"Dedicação Exclusiva","unidade_organizacional":"Faculdade de Computação","endereco":"Campus Santa Mônica - Bloco 1B - Sala 116","areas":"Otimização Computacional, Programação Não Linear Inteira Mista, Otimização Combinatória, Otimização Global, Computação Científica, Inteligência Computacional, Metaheurísticas."}
-hash: "b30760a65b56d025"
+hash: "e54769658287f248"
 ---
 
 # Wendel Alexandre Xavier de Melo
@@ -22,7 +22,7 @@ Professor Adjunto - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 09/05/2017 (9 anos, 6 meses, 25 dias)
+**Data de ingresso:** 09/05/2017 (9 anos, 7 meses, 2 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

@@ -6,7 +6,7 @@ unidade: "facom"
 secao: "telefones"
 tags: ["facom","telefones"]
 source: "https://facom.ufu.br/telefones"
-hash: "c004df9199a7b946"
+hash: "2a72e70f2e2efc0c"
 ---
 
 # Telefones
@@ -60,8 +60,8 @@ hash: "c004df9199a7b946"
 -   [Eliana Pantaleão](https://facom.ufu.br/pessoas/docentes/eliana-pantaleao) — +55 34 3823-1917 **Ramal:** 219
 -   [Empresa Júnior da Faculdade de Computação - TechMob](empresas-juniores/techmob.md) — +55 34 3239-4054
 -   [Eric Ribeiro Madureira](pessoas/tecnico-administrativos/eric-ribeiro-madureira.md) — +55 34 3239-4393 **Ramal:** 4393
--   [Erisvaldo Araújo Fialho](pessoas/tecnico-administrativos/erisvaldo-araujo-fialho.md) — +55 34 3239-4470
 -   [Erisvaldo Araújo Fialho](pessoas/tecnico-administrativos/erisvaldo-araujo-fialho-0.md) — +55 34 3239-4470
+-   [Erisvaldo Araújo Fialho](pessoas/tecnico-administrativos/erisvaldo-araujo-fialho.md) — +55 34 3239-4470
 -   [Esther Faria Rodrigues](pessoas/tecnico-administrativos/esther-faria-rodrigues.md)  — +55 34 3239-4334 **Ramal:** 4334
 -   [Eustáquio São José de Faria](pessoas/docentes/eustaquio-sao-jose-de-faria.md) — +55 34 3291-5964 **Ramal:** 5964
 -   [Fabiano Azevedo Dorça](https://facom.ufu.br/pessoas/docentes/fabiano-azevedo-dorca) — +55 34 3239-4306
@@ -92,8 +92,8 @@ hash: "c004df9199a7b946"
 -   [José Gustavo de Souza Paiva](pessoas/docentes/jose-gustavo-de-souza-paiva.md) — +55 34 3239-4576
 -   [José Humberto do Nascimento](pessoas/tecnico-administrativos/jose-humberto-do-nascimento.md) — +55 34 3810-1044
 -   [José Humberto do Nascimento](pessoas/tecnico-administrativos/jose-humberto-do-nascimento-0.md) — +55 34 3810-1044
--   [Julio Cesar de Sousa e Amaral](pessoas/tecnico-administrativos/julio-cesar-de-sousa-e-amaral-0.md) — +55 34 3810-1066 **Ramal:** 1066
 -   [Júlio César de Sousa e Amaral](pessoas/tecnico-administrativos/julio-cesar-de-sousa-e-amaral.md) — +55 34 3810-1066
+-   [Julio Cesar de Sousa e Amaral](pessoas/tecnico-administrativos/julio-cesar-de-sousa-e-amaral-0.md) — +55 34 3810-1066 **Ramal:** 1066
 -   [Kifayat Ullah](pessoas/docentes/kifayat-ullah.md) — +55 34 3239-4211
 -   [Laboratórios FACOM/UFU - Bloco 1B: campus Santa Mônica](https://facom.ufu.br/unidades/laboratorio/laboratorios-facomufu-bloco-1b-campus-santa-monica) — +55 34 3239-4220 **Ramal:** 4220
 -   [Lásaro Jonas Camargos](pessoas/docentes/lasaro-jonas-camargos.md) — +55 34 3239-4530
@@ -157,8 +157,8 @@ hash: "c004df9199a7b946"
 -   [Thiago Pirola Ribeiro](https://facom.ufu.br/pessoas/docentes/thiago-pirola-ribeiro) — +55 34 3239-4478 **Ramal:** 4478
 -   [Victor Marques Oliveira](pessoas/tecnico-administrativos/victor-marques-oliveira-0.md) — +55 34 3239-4334
 -   [Victor Sobreira](pessoas/docentes/victor-sobreira.md) — +55 34 3810-1051
--   [Vinícius Soares Oliveira de Sousa Gervásio](pessoas/tecnico-administrativos/vinicius-soares-oliveira-de-sousa-gervasio-0.md) — +55 34 3239-4393
 -   [Vinícius Soares Oliveira de Sousa Gervásio](pessoas/tecnico-administrativos/vinicius-soares-oliveira-de-sousa-gervasio.md) — +55 34 3239-4393 **Ramal:** 4393
+-   [Vinícius Soares Oliveira de Sousa Gervásio](pessoas/tecnico-administrativos/vinicius-soares-oliveira-de-sousa-gervasio-0.md) — +55 34 3239-4393
 -   [Wanderson Acássio Gomes](pessoas/tecnico-administrativos/wanderson-acassio-gomes.md) — +55 34 3239-4220 **Ramal:** 4220
 -   [Wendel Alexandre Xavier de Melo](pessoas/docentes/wendel-alexandre-xavier-de-melo.md) — +55 34 3239-4510 **Ramal:** 4510
 -   [William Chaves de Souza Carvalho](pessoas/docentes/william-chaves-de-souza-carvalho.md) — +55 34 3239-4392

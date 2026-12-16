@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Renato Alves Pereira Terceiro"
-description: "Situação Funcional: Ex-técnico Data de ingresso: 22/08/2023 (3 anos, 3 meses, 16 dias)"
+description: "Situação Funcional: Ex-técnico Data de ingresso: 22/08/2023 (3 anos, 3 meses, 21 dias)"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,11 +9,11 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/renato-alves-perei
 publicado: "2023-08-22"
 atualizado: "2024-07-17"
 pessoa: {"categoria":"Técnico-Administrativo","situacao":"Ex-técnico"}
-hash: "ca43e13819fbed15"
+hash: "b81e81e586561e67"
 ---
 
 # Renato Alves Pereira Terceiro
 
 **Situação Funcional:** Ex-técnico
 
-**Data de ingresso:** 22/08/2023 (3 anos, 3 meses, 16 dias)
+**Data de ingresso:** 22/08/2023 (3 anos, 3 meses, 21 dias)

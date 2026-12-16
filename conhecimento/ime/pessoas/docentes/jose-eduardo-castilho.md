@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Jose Eduardo Castilho"
-description: "Situação Funcional: Ex-docente Data de ingresso: 13/01/1992 (34 anos, 10 meses, 24 dias) Data da Saida: 22/03/2005"
+description: "Situação Funcional: Ex-docente Data de ingresso: 13/01/1992 (34 anos, 11 meses, 3 dias) Data da Saida: 22/03/2005"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/jose-eduardo-castilho"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"Ex-docente"}
-hash: "fa95fc0ea5a7a8e9"
+hash: "226a0ba43f95ff6e"
 ---
 
 # Jose Eduardo Castilho
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 13/01/1992 (34 anos, 10 meses, 24 dias)
+**Data de ingresso:** 13/01/1992 (34 anos, 11 meses, 3 dias)
 
 **Data da Saida:** 22/03/2005

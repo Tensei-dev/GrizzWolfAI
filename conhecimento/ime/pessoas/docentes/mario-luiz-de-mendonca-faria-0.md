@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Mário Luiz de Mendonça Faria"
-description: "Situação Funcional: Aposentado Data de ingresso: 05/07/1977 (49 anos, 5 meses, 2 dias) Data da Saida: 01/08/2023"
+description: "Situação Funcional: Aposentado Data de ingresso: 05/07/1977 (49 anos, 5 meses, 11 dias) Data da Saida: 01/08/2023"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/mario-luiz-de-mendonca-faria-0"
 publicado: "2025-02-04"
 atualizado: "2025-02-04"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "93d21a36e43645dd"
+hash: "e0336c0de8080533"
 ---
 
 # Mário Luiz de Mendonça Faria
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 05/07/1977 (49 anos, 5 meses, 2 dias)
+**Data de ingresso:** 05/07/1977 (49 anos, 5 meses, 11 dias)
 
 **Data da Saida:** 01/08/2023

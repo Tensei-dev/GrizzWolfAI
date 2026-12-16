@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Jordana Souza Paula"
-description: "Situação Funcional: Ex-técnico Data de ingresso: 04/12/2018 (8 anos, 4 dias) Unidade Organizacional: Faculdade de Computação"
+description: "Situação Funcional: Ex-técnico Data de ingresso: 04/12/2018 (8 anos, 8 dias) Unidade Organizacional: Faculdade de Computação"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,13 +9,13 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/jordana-souza-paul
 publicado: "2024-12-05"
 atualizado: "2025-09-30"
 pessoa: {"categoria":"Técnico-Administrativo","situacao":"Ex-técnico","unidade_organizacional":"Faculdade de Computação"}
-hash: "22315b21f4b29ffc"
+hash: "f9823e209354ace8"
 ---
 
 # Jordana Souza Paula
 
 **Situação Funcional:** Ex-técnico
 
-**Data de ingresso:** 04/12/2018 (8 anos, 4 dias)
+**Data de ingresso:** 04/12/2018 (8 anos, 8 dias)
 
 **Unidade Organizacional:** [Faculdade de Computação](https://facom.ufu.br/unidades/unidade-academica/faculdade-de-computacao)

@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Taciana Oliveira Souza"
-description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 12/11/2013 (13 anos, 25 dias) Regime de…"
+description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 12/11/2013 (13 anos, 1 mês, 4 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/taciana-oliveira-souza"
 publicado: "2019-11-11"
 atualizado: "2026-10-23"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"tacioli@ufu.br"}
-hash: "9603397547454ad1"
+hash: "f23b1f70a918601b"
 ---
 
 # Taciana Oliveira Souza
@@ -22,7 +22,7 @@ Professor Associado - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 12/11/2013 (13 anos, 25 dias)
+**Data de ingresso:** 12/11/2013 (13 anos, 1 mês, 4 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Mauricio Amaral Gonçalves"
-description: "Professor Substituto - 40 horas Cargo: Professor Substituto Situação Funcional: Ex-docente Data de ingresso: 16/04/2015 (11 anos, 7 meses, 22 dias) Regime de Trabalho: 40 horas Unidade…"
+description: "Professor Substituto - 40 horas Cargo: Professor Substituto Situação Funcional: Ex-docente Data de ingresso: 16/04/2015 (11 anos, 7 meses, 26 dias) Regime de Trabalho: 40 horas Unidade…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/mauricio-amaral-goncalves"
 publicado: "2025-02-26"
 atualizado: "2025-02-26"
 pessoa: {"categoria":"Docente","funcao":"Professor Substituto - 40 horas","cargo":"Professor Substituto","situacao":"Ex-docente","regime":"40 horas","unidade_organizacional":"Faculdade de Computação"}
-hash: "bbc0d2971381899a"
+hash: "f4c29ca4e423bf75"
 ---
 
 # Mauricio Amaral Gonçalves
@@ -20,7 +20,7 @@ Professor Substituto - 40 horas
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 16/04/2015 (11 anos, 7 meses, 22 dias)
+**Data de ingresso:** 16/04/2015 (11 anos, 7 meses, 26 dias)
 
 **Regime de Trabalho:** 40 horas
 

@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/andre-ricardo-backes"
 publicado: "2018-09-27"
 atualizado: "2025-02-26"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Nível III - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado - Nível III","situacao":"Ex-docente","titulacao":"Doutorado","regime":"Dedicação Exclusiva","unidade_organizacional":"Faculdade de Computação","endereco":"Campus Santa Mônica - Bloco 1B - Sala 125","areas":"Tem experiência na área de Ciência da Computação , com ênfase em Metodologia e Técnicas da Computação. Atuando principalmente nos seguintes temas: Caminhada deterministica, complexidade, Dimensão Fractal, redes complexas, Análise de Imagem."}
-hash: "05d5b19a8ee7ca70"
+hash: "0f7bb70e0c4f0eeb"
 ---
 
 # André Ricardo Backes
@@ -22,7 +22,7 @@ Professor Associado - Nível III - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 17/08/2010 (16 anos, 3 meses, 21 dias)
+**Data de ingresso:** 17/08/2010 (16 anos, 3 meses, 25 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

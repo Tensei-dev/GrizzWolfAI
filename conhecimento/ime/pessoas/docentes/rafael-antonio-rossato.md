@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Rafael Antônio Rossato"
-description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 13/01/2015 (11 anos, 10 meses, 24 dias) Regime…"
+description: "Professor Associado - Doutorado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 13/01/2015 (11 anos, 11 meses, 3 dias) Regime…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/rafael-antonio-rossato"
 publicado: "2019-11-11"
 atualizado: "2026-10-23"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"rafaelrossato@ufu.br","areas":"Matemática (ênfase em Equações Diferenciais Parciais)"}
-hash: "a222befe56b912c3"
+hash: "de6ecffa1da1055e"
 ---
 
 # Rafael Antônio Rossato
@@ -22,7 +22,7 @@ Professor Associado - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 13/01/2015 (11 anos, 10 meses, 24 dias)
+**Data de ingresso:** 13/01/2015 (11 anos, 11 meses, 3 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

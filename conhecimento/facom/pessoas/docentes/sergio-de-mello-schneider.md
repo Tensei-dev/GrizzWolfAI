@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Sérgio de Mello Schneider"
-description: "Professor Titular - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: In memoriam Data de ingresso: 01/07/1985 (41 anos, 5 meses, 7 dias) Regime de Trabalho: Dedicação Exclusiva"
+description: "Professor Titular - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: In memoriam Data de ingresso: 01/07/1985 (41 anos, 5 meses, 11 dias) Regime de Trabalho: Dedicação Exclusiva"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/sergio-de-mello-schneider"
 publicado: "2024-12-06"
 atualizado: "2024-12-09"
 pessoa: {"categoria":"Docente","funcao":"Professor Titular - Dedicação Exclusiva","cargo":"Professor Titular","situacao":"In memoriam","regime":"Dedicação Exclusiva"}
-hash: "7964058e71a3b493"
+hash: "ff2c236e19e81fbd"
 ---
 
 # Sérgio de Mello Schneider
@@ -20,6 +20,6 @@ Professor Titular - Dedicação Exclusiva
 
 **Situação Funcional:** In memoriam
 
-**Data de ingresso:** 01/07/1985 (41 anos, 5 meses, 7 dias)
+**Data de ingresso:** 01/07/1985 (41 anos, 5 meses, 11 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva

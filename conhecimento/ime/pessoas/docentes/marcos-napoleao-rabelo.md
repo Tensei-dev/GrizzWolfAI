@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Marcos Napoleão Rabelo"
-description: "Situação Funcional: Ex-docente Data de ingresso: 10/11/2008 (18 anos, 27 dias) Data da Saida: 12/08/2009"
+description: "Situação Funcional: Ex-docente Data de ingresso: 10/11/2008 (18 anos, 1 mês, 6 dias) Data da Saida: 12/08/2009"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/marcos-napoleao-rabelo"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"Ex-docente"}
-hash: "ca7f10cea07711f7"
+hash: "732b958f768b943f"
 ---
 
 # Marcos Napoleão Rabelo
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 10/11/2008 (18 anos, 27 dias)
+**Data de ingresso:** 10/11/2008 (18 anos, 1 mês, 6 dias)
 
 **Data da Saida:** 12/08/2009
