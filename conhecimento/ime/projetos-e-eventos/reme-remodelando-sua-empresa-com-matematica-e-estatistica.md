@@ -7,13 +7,13 @@ secao: "projetos-e-eventos"
 tags: ["ime","projetos-e-eventos"]
 source: "https://ime.ufu.br/projetos-e-eventos/reme-remodelando-sua-empresa-com-matematica-e-estatistica"
 publicado: "2026-09-16"
-atualizado: "2026-12-16"
-hash: "79e439eb9ccf2987"
+atualizado: "2026-12-17"
+hash: "cb68b6a845ee1208"
 ---
 
 # REME – Remodelando sua Empresa com Matemática e Estatística
 
-# Projeto de Extensão e Pesquisa · IME/UFU
+# Projeto de Extensão · IME/UFU
 
 #### Matemática e Estatística Aplicadas a Desafios Reais de Empresas
 

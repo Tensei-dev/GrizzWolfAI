@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Gabriel Firme da Fonseca"
-description: "Assistente em Administração Cargo: Assistente em Administração Situação Funcional: Em exercício Data de ingresso: 03/11/2005 (21 anos, 1 mês, 9 dias) Unidade Organizacional: Secretaria da Faculdade…"
+description: "Assistente em Administração Cargo: Assistente em Administração Situação Funcional: Em exercício Data de ingresso: 03/11/2005 (21 anos, 1 mês, 15 dias) Unidade Organizacional: Secretaria da Faculdade…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/gabriel-firme-da-f
 publicado: "2022-11-17"
 atualizado: "2025-12-12"
 pessoa: {"categoria":"Técnico-Administrativo","funcao":"Assistente em Administração","cargo":"Assistente em Administração","situacao":"Em exercício","unidade_organizacional":"Secretaria da Faculdade de Computação","email":"gabrielfirme@ufu.br"}
-hash: "5605558b792417b8"
+hash: "0e53aab567bcda6c"
 ---
 
 # Gabriel Firme da Fonseca
@@ -20,7 +20,7 @@ Assistente em Administração
 
 **Situação Funcional:** Em exercício
 
-**Data de ingresso:** 03/11/2005 (21 anos, 1 mês, 9 dias)
+**Data de ingresso:** 03/11/2005 (21 anos, 1 mês, 15 dias)
 
 **Unidade Organizacional:** [Secretaria da Faculdade de Computação](../../secretaria.md)
 

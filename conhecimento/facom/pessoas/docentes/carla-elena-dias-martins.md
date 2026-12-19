@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Carla Elena Dias Martins"
-description: "Professor Substituto - 40 horas Cargo: Professor Substituto Situação Funcional: Ex-docente Data de ingresso: 17/03/2003 (23 anos, 8 meses, 26 dias) Regime de Trabalho: 40 horas Unidade…"
+description: "Professor Substituto - 40 horas Cargo: Professor Substituto Situação Funcional: Ex-docente Data de ingresso: 17/03/2003 (23 anos, 9 meses, 2 dias) Regime de Trabalho: 40 horas Unidade Organizacional:…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/carla-elena-dias-martins"
 publicado: "2025-02-26"
 atualizado: "2025-02-26"
 pessoa: {"categoria":"Docente","funcao":"Professor Substituto - 40 horas","cargo":"Professor Substituto","situacao":"Ex-docente","regime":"40 horas","unidade_organizacional":"Faculdade de Computação"}
-hash: "21937c1f462b72e6"
+hash: "e8ec86578728bf63"
 ---
 
 # Carla Elena Dias Martins
@@ -20,7 +20,7 @@ Professor Substituto - 40 horas
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 17/03/2003 (23 anos, 8 meses, 26 dias)
+**Data de ingresso:** 17/03/2003 (23 anos, 9 meses, 2 dias)
 
 **Regime de Trabalho:** 40 horas
 

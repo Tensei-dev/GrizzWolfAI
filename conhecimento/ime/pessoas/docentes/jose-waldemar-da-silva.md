@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "José Waldemar da Silva"
-description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 10/11/2009 (17 anos, 1 mês, 6 dias) Regime de…"
+description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 10/11/2009 (17 anos, 1 mês, 9 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/jose-waldemar-da-silva"
 publicado: "2019-11-11"
 atualizado: "2026-10-21"
 pessoa: {"categoria":"Docente","funcao":"Professor Titular - Doutorado - Dedicação Exclusiva","cargo":"Professor Titular","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"zewaldemar@ufu.br","areas":"estatística, estatística experimental e inferëncia bayesiana"}
-hash: "1f3b5231e081fda0"
+hash: "83ae25718bfc74d1"
 ---
 
 # José Waldemar da Silva
@@ -22,7 +22,7 @@ Professor Titular - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 10/11/2009 (17 anos, 1 mês, 6 dias)
+**Data de ingresso:** 10/11/2009 (17 anos, 1 mês, 9 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

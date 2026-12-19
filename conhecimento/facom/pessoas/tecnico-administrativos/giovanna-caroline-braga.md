@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Giovanna Caroline Braga"
-description: "Assistente em Administração Cargo: Assistente em Administração Situação Funcional: Ex-técnico Data de ingresso: 11/03/2024 (2 anos, 9 meses, 2 dias) Qualificação: Estudante do curso de Geografia…"
+description: "Assistente em Administração Cargo: Assistente em Administração Situação Funcional: Ex-técnico Data de ingresso: 11/03/2024 (2 anos, 9 meses, 7 dias) Qualificação: Estudante do curso de Geografia…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/giovanna-caroline-
 publicado: "2024-07-17"
 atualizado: "2025-05-15"
 pessoa: {"categoria":"Técnico-Administrativo","funcao":"Assistente em Administração","cargo":"Assistente em Administração","situacao":"Ex-técnico"}
-hash: "c5342e86bd7bb8e6"
+hash: "f5ef899c297316cf"
 ---
 
 # Giovanna Caroline Braga
@@ -20,7 +20,7 @@ Assistente em Administração
 
 **Situação Funcional:** Ex-técnico
 
-**Data de ingresso:** 11/03/2024 (2 anos, 9 meses, 2 dias)
+**Data de ingresso:** 11/03/2024 (2 anos, 9 meses, 7 dias)
 
 **Qualificação:**
 

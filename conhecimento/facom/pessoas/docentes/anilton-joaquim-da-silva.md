@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Anilton Joaquim da Silva"
-description: "Professor Adjunto - Mestrado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Aposentado Titulação: Mestrado Data de ingresso: 01/07/1987 (39 anos, 5 meses, 11 dias) Regime de…"
+description: "Professor Adjunto - Mestrado - Dedicação Exclusiva Cargo: Professor Adjunto Situação Funcional: Aposentado Titulação: Mestrado Data de ingresso: 01/07/1987 (39 anos, 5 meses, 17 dias) Regime de…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/anilton-joaquim-da-silva"
 publicado: "2018-09-27"
 atualizado: "2025-02-27"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto - Mestrado - Dedicação Exclusiva","cargo":"Professor Adjunto","situacao":"Aposentado","titulacao":"Mestrado","regime":"Dedicação Exclusiva","unidade_organizacional":"Faculdade de Computação","endereco":"Campus Santa Mônica - Bloco 1B - Sala 133","areas":"Matemática (ênfase em Matemática Aplicada)"}
-hash: "a3929a2c12d8180a"
+hash: "34b39c2e1c2d63df"
 ---
 
 # Anilton Joaquim da Silva
@@ -22,7 +22,7 @@ Professor Adjunto - Mestrado - Dedicação Exclusiva
 
 **Titulação:** Mestrado
 
-**Data de ingresso:** 01/07/1987 (39 anos, 5 meses, 11 dias)
+**Data de ingresso:** 01/07/1987 (39 anos, 5 meses, 17 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

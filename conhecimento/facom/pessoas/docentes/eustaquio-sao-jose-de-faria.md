@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Eustáquio São José de Faria"
-description: "Professor Associado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Ex-docente Data de ingresso: 03/02/2011 (15 anos, 10 meses, 9 dias) Regime de Trabalho: Dedicação Exclusiva…"
+description: "Professor Associado - Dedicação Exclusiva Cargo: Professor Associado Situação Funcional: Ex-docente Data de ingresso: 03/02/2011 (15 anos, 10 meses, 15 dias) Regime de Trabalho: Dedicação Exclusiva…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/eustaquio-sao-jose-de-faria"
 publicado: "2024-12-06"
 atualizado: "2024-12-06"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado - Dedicação Exclusiva","cargo":"Professor Associado","situacao":"Ex-docente","regime":"Dedicação Exclusiva"}
-hash: "f9add9006922a0d2"
+hash: "6fad56af1453e36f"
 ---
 
 # Eustáquio São José de Faria
@@ -20,7 +20,7 @@ Professor Associado - Dedicação Exclusiva
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 03/02/2011 (15 anos, 10 meses, 9 dias)
+**Data de ingresso:** 03/02/2011 (15 anos, 10 meses, 15 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

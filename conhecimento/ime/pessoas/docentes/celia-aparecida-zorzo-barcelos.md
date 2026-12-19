@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Célia Aparecida Zorzo Barcelos"
-description: "Situação Funcional: Aposentado Data de ingresso: 14/09/1981 (45 anos, 3 meses, 2 dias) Data da Saida: 08/03/2002"
+description: "Situação Funcional: Aposentado Data de ingresso: 14/09/1981 (45 anos, 3 meses, 5 dias) Data da Saida: 08/03/2002"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/celia-aparecida-zorzo-barcelos"
 publicado: "2025-01-13"
 atualizado: "2025-01-13"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "138fb03aa28225a3"
+hash: "88da905cbe458a69"
 ---
 
 # Célia Aparecida Zorzo Barcelos
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 14/09/1981 (45 anos, 3 meses, 2 dias)
+**Data de ingresso:** 14/09/1981 (45 anos, 3 meses, 5 dias)
 
 **Data da Saida:** 08/03/2002

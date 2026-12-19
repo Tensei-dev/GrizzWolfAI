@@ -6,7 +6,7 @@ unidade: "facom"
 secao: "telefones"
 tags: ["facom","telefones"]
 source: "https://facom.ufu.br/telefones"
-hash: "2a72e70f2e2efc0c"
+hash: "ab527759898b8438"
 ---
 
 # Telefones
@@ -90,8 +90,8 @@ hash: "2a72e70f2e2efc0c"
 -   [Jordana Souza Paula](pessoas/tecnico-administrativos/jordana-souza-paula.md) — +55 34 3239-4263 **Ramal:** 4263
 -   [José de Melo Júnior](pessoas/tecnico-administrativos/jose-de-melo-junior.md) — +55 34 3239-4220 **Ramal:** 4220
 -   [José Gustavo de Souza Paiva](pessoas/docentes/jose-gustavo-de-souza-paiva.md) — +55 34 3239-4576
--   [José Humberto do Nascimento](pessoas/tecnico-administrativos/jose-humberto-do-nascimento.md) — +55 34 3810-1044
 -   [José Humberto do Nascimento](pessoas/tecnico-administrativos/jose-humberto-do-nascimento-0.md) — +55 34 3810-1044
+-   [José Humberto do Nascimento](pessoas/tecnico-administrativos/jose-humberto-do-nascimento.md) — +55 34 3810-1044
 -   [Júlio César de Sousa e Amaral](pessoas/tecnico-administrativos/julio-cesar-de-sousa-e-amaral.md) — +55 34 3810-1066
 -   [Julio Cesar de Sousa e Amaral](pessoas/tecnico-administrativos/julio-cesar-de-sousa-e-amaral-0.md) — +55 34 3810-1066 **Ramal:** 1066
 -   [Kifayat Ullah](pessoas/docentes/kifayat-ullah.md) — +55 34 3239-4211

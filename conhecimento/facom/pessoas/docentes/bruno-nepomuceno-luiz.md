@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Bruno Nepomuceno Luiz"
-description: "Professor Substituto - 40 horas Cargo: Professor Substituto Situação Funcional: Ex-docente Data de ingresso: 01/03/2001 (25 anos, 9 meses, 12 dias) Regime de Trabalho: 40 horas Unidade…"
+description: "Professor Substituto - 40 horas Cargo: Professor Substituto Situação Funcional: Ex-docente Data de ingresso: 01/03/2001 (25 anos, 9 meses, 18 dias) Regime de Trabalho: 40 horas Unidade…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/docentes/bruno-nepomuceno-luiz"
 publicado: "2025-02-26"
 atualizado: "2025-02-26"
 pessoa: {"categoria":"Docente","funcao":"Professor Substituto - 40 horas","cargo":"Professor Substituto","situacao":"Ex-docente","regime":"40 horas","unidade_organizacional":"Faculdade de Computação"}
-hash: "182e8d6a6270e912"
+hash: "48a931e5a283a632"
 ---
 
 # Bruno Nepomuceno Luiz
@@ -20,7 +20,7 @@ Professor Substituto - 40 horas
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 01/03/2001 (25 anos, 9 meses, 12 dias)
+**Data de ingresso:** 01/03/2001 (25 anos, 9 meses, 18 dias)
 
 **Regime de Trabalho:** 40 horas
 

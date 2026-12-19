@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Julio Cesar de Sousa e Amaral"
-description: "Técnico(a) de Laboratório - Informática Cargo: Técnico(a) de Laboratório - Informática Situação Funcional: Em exercício Data de ingresso: 11/07/2018 (8 anos, 5 meses) Formação: Graduado em Tradução…"
+description: "Técnico(a) de Laboratório - Informática Cargo: Técnico(a) de Laboratório - Informática Situação Funcional: Em exercício Data de ingresso: 11/07/2018 (8 anos, 5 meses, 7 dias) Formação: Graduado em…"
 unidade: "facom"
 secao: "pessoas"
 tags: ["facom","pessoas"]
@@ -9,7 +9,7 @@ source: "https://facom.ufu.br/pessoas/tecnico-administrativos/julio-cesar-de-sou
 publicado: "2023-01-16"
 atualizado: "2023-04-25"
 pessoa: {"categoria":"Técnico-Administrativo","funcao":"Técnico(a) de Laboratório - Informática","cargo":"Técnico(a) de Laboratório - Informática","situacao":"Em exercício","unidade_organizacional":"Faculdade de Computação","email":"julio.amaral@ufu.br"}
-hash: "f80137cdd65db862"
+hash: "55c1e2f213a57c59"
 ---
 
 # Julio Cesar de Sousa e Amaral
@@ -20,7 +20,7 @@ Técnico(a) de Laboratório - Informática
 
 **Situação Funcional:** Em exercício
 
-**Data de ingresso:** 11/07/2018 (8 anos, 5 meses)
+**Data de ingresso:** 11/07/2018 (8 anos, 5 meses, 7 dias)
 
 **Formação:**
 
