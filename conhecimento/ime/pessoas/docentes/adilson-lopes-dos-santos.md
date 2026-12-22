@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Adilson Lopes dos Santos"
-description: "Professor Adjunto IV - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto IV Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 10/12/2013 (13 anos, 9 dias) Regime de…"
+description: "Professor Adjunto IV - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto IV Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 10/12/2013 (13 anos, 12 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/adilson-lopes-dos-santos"
 publicado: "2019-11-11"
 atualizado: "2026-10-15"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto IV - Doutorado - Dedicação Exclusiva","cargo":"Professor Adjunto IV","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"adilson@ufu.br"}
-hash: "d1c70163e9900da1"
+hash: "a30b4694445fd2db"
 ---
 
 # Adilson Lopes dos Santos
@@ -22,7 +22,7 @@ Professor Adjunto IV - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 10/12/2013 (13 anos, 9 dias)
+**Data de ingresso:** 10/12/2013 (13 anos, 12 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

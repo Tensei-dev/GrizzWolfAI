@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Nadir Soares de Faria"
-description: "Situação Funcional: Aposentado Data de ingresso: 15/07/1979 (47 anos, 5 meses, 4 dias) Data da Saida: 31/08/1992"
+description: "Situação Funcional: Aposentado Data de ingresso: 15/07/1979 (47 anos, 5 meses, 7 dias) Data da Saida: 31/08/1992"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/nadir-soares-de-faria"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "452284b1a5d865eb"
+hash: "9087516a3b06645e"
 ---
 
 # Nadir Soares de Faria
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 15/07/1979 (47 anos, 5 meses, 4 dias)
+**Data de ingresso:** 15/07/1979 (47 anos, 5 meses, 7 dias)
 
 **Data da Saida:** 31/08/1992

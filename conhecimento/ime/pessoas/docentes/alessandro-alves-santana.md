@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Alessandro Alves Santana"
-description: "Professor Adjunto IV - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto IV Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 06/11/2006 (20 anos, 1 mês, 13 dias) Regime…"
+description: "Professor Adjunto IV - Doutorado - Dedicação Exclusiva Cargo: Professor Adjunto IV Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 06/11/2006 (20 anos, 1 mês, 16 dias) Regime…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/alessandro-alves-santana"
 publicado: "2019-11-11"
 atualizado: "2026-10-15"
 pessoa: {"categoria":"Docente","funcao":"Professor Adjunto IV - Doutorado - Dedicação Exclusiva","cargo":"Professor Adjunto IV","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"alessandro.santana@ufu.br","areas":"Matemática (ênfase em Análise Numérica, atuando principalmente nos seguintes temas: matemática aplicada, método de diferenças finitas, análise numérica, computação científica e método dos volumes finitos); matemática aplicada, método de diferenças finitas, análise numérica, computação científica e método dos volumes finitos"}
-hash: "b99b0361910ac9a8"
+hash: "e2ad2027262dad63"
 ---
 
 # Alessandro Alves Santana
@@ -22,7 +22,7 @@ Professor Adjunto IV - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 06/11/2006 (20 anos, 1 mês, 13 dias)
+**Data de ingresso:** 06/11/2006 (20 anos, 1 mês, 16 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

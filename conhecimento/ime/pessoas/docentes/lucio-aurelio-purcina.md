@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Lúcio Aurélio Purcina"
-description: "Situação Funcional: Ex-docente Data de ingresso: 15/02/2011 (15 anos, 10 meses, 4 dias) Data da Saida: 07/07/2014"
+description: "Situação Funcional: Ex-docente Data de ingresso: 15/02/2011 (15 anos, 10 meses, 7 dias) Data da Saida: 07/07/2014"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/lucio-aurelio-purcina"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"Ex-docente"}
-hash: "3a011e6249bd445a"
+hash: "878bbb1340a6b6a6"
 ---
 
 # Lúcio Aurélio Purcina
 
 **Situação Funcional:** Ex-docente
 
-**Data de ingresso:** 15/02/2011 (15 anos, 10 meses, 4 dias)
+**Data de ingresso:** 15/02/2011 (15 anos, 10 meses, 7 dias)
 
 **Data da Saida:** 07/07/2014

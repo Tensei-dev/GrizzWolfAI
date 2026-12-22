@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "José Maria"
-description: "Situação Funcional: Aposentado Data de ingresso: 01/03/1979 (47 anos, 9 meses, 18 dias) Data da Saida: 01/04/2014"
+description: "Situação Funcional: Aposentado Data de ingresso: 01/03/1979 (47 anos, 9 meses, 21 dias) Data da Saida: 01/04/2014"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/jose-maria"
 publicado: "2025-02-04"
 atualizado: "2025-02-04"
 pessoa: {"categoria":"Docente","situacao":"Aposentado"}
-hash: "5fb0305e144db8cb"
+hash: "ab084b2ee793d22d"
 ---
 
 # José Maria
 
 **Situação Funcional:** Aposentado
 
-**Data de ingresso:** 01/03/1979 (47 anos, 9 meses, 18 dias)
+**Data de ingresso:** 01/03/1979 (47 anos, 9 meses, 21 dias)
 
 **Data da Saida:** 01/04/2014

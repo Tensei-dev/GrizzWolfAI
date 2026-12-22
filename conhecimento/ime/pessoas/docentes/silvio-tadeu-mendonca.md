@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Sílvio Tadeu Mendonça"
-description: "Situação Funcional: In memoriam Data de ingresso: 02/06/1980 (46 anos, 6 meses, 17 dias) Data da Saida: 07/05/2008"
+description: "Situação Funcional: In memoriam Data de ingresso: 02/06/1980 (46 anos, 6 meses, 20 dias) Data da Saida: 07/05/2008"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,13 +9,13 @@ source: "https://ime.ufu.br/pessoas/docentes/silvio-tadeu-mendonca"
 publicado: "2025-02-19"
 atualizado: "2025-02-19"
 pessoa: {"categoria":"Docente","situacao":"In memoriam"}
-hash: "43b56ee667c7aa0e"
+hash: "38a80d4c6108a24a"
 ---
 
 # Sílvio Tadeu Mendonça
 
 **Situação Funcional:** In memoriam
 
-**Data de ingresso:** 02/06/1980 (46 anos, 6 meses, 17 dias)
+**Data de ingresso:** 02/06/1980 (46 anos, 6 meses, 20 dias)
 
 **Data da Saida:** 07/05/2008

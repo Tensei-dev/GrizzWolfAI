@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Aldicio José Miranda"
-description: "Professor Associado I - Doutorado - Dedicação Exclusiva Cargo: Professor Associado I Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 12/11/2013 (13 anos, 1 mês, 7 dias) Regime…"
+description: "Professor Associado I - Doutorado - Dedicação Exclusiva Cargo: Professor Associado I Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 12/11/2013 (13 anos, 1 mês, 10 dias)…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/aldicio-jose-miranda"
 publicado: "2019-11-11"
 atualizado: "2026-10-15"
 pessoa: {"categoria":"Docente","funcao":"Professor Associado I - Doutorado - Dedicação Exclusiva","cargo":"Professor Associado I","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"aldicio@ufu.br","areas":"Matemática (ênfase em Teoria de singularidades)"}
-hash: "3419a1e5736dccd1"
+hash: "1491b7ada00230c3"
 ---
 
 # Aldicio José Miranda
@@ -22,7 +22,7 @@ Professor Associado I - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 12/11/2013 (13 anos, 1 mês, 7 dias)
+**Data de ingresso:** 12/11/2013 (13 anos, 1 mês, 10 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 

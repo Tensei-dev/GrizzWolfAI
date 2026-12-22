@@ -1,7 +1,7 @@
 ---
 type: "pessoa"
 title: "Fabiana Fiorezi de Marco Matos"
-description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 08/08/2005 (21 anos, 4 meses, 11 dias) Regime de…"
+description: "Professor Titular - Doutorado - Dedicação Exclusiva Cargo: Professor Titular Situação Funcional: Em exercício Titulação: Doutorado Data de ingresso: 08/08/2005 (21 anos, 4 meses, 14 dias) Regime de…"
 unidade: "ime"
 secao: "pessoas"
 tags: ["ime","pessoas"]
@@ -9,7 +9,7 @@ source: "https://ime.ufu.br/pessoas/docentes/fabiana-fiorezi-de-marco-matos"
 publicado: "2019-11-11"
 atualizado: "2026-10-15"
 pessoa: {"categoria":"Docente","funcao":"Professor Titular - Doutorado - Dedicação Exclusiva","cargo":"Professor Titular","situacao":"Em exercício","titulacao":"Doutorado","regime":"Dedicação Exclusiva","email":"fabiana.marco@ufu.br"}
-hash: "c0cbf4f6cc03cb89"
+hash: "cc4b6263b0fbadc5"
 ---
 
 # Fabiana Fiorezi de Marco Matos
@@ -22,7 +22,7 @@ Professor Titular - Doutorado - Dedicação Exclusiva
 
 **Titulação:** Doutorado
 
-**Data de ingresso:** 08/08/2005 (21 anos, 4 meses, 11 dias)
+**Data de ingresso:** 08/08/2005 (21 anos, 4 meses, 14 dias)
 
 **Regime de Trabalho:** Dedicação Exclusiva
 
